@@ -1,0 +1,118 @@
+{
+  "itemId": 29462210073,
+  "shopId": 1313149887,
+  "name": "Túi xách Auudre Túi xách nữ 2026 Phong cách mới Xuân hè đeo vai Túi nhỏ",
+  "url": "https://shopee.vn/product/1313149887/29462210073",
+  "sales": {
+    "historical": null,
+    "historicalDisplay": "1k+ đã bán",
+    "historicalRaw": 0,
+    "monthly": 1,
+    "monthlyDisplay": "1 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdvm-m0iqzj7fphv426",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-sg-11134201-7rdvm-m0iqzj7fphv426.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdxc-m0iqzj9xlude83",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-sg-11134201-7rdxc-m0iqzj9xlude83.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdwm-m0iqzj9xluda88",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-sg-11134201-7rdwm-m0iqzj9xluda88.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdyi-m0iqv5ybwn9l4c",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-sg-11134201-7rdyi-m0iqv5ybwn9l4c.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdwg-m0iqv5zzrekk27",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-sg-11134201-7rdwg-m0iqv5zzrekk27.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdx6-m0iqv61xok5g5b",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-sg-11134201-7rdx6-m0iqv61xok5g5b.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdxo-m0iqv61dqrycbb",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-sg-11134201-7rdxo-m0iqv61dqrycbb.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m0iqqldmqq1a30",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-7ras8-m0iqqldmqq1a30.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m0iqqldmqqpz04",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-7ras8-m0iqqldmqqpz04.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rdwr-m0iqtfvwnn4901",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-sg-11134201-7rdwr-m0iqtfvwnn4901.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m0iqtjyep9s73b",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-7ras8-m0iqtjyep9s73b.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.868181818181818,
+    "display": "4.9",
+    "count": 220,
+    "byStar": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 11,
+      "5": 202
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

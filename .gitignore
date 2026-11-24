@@ -1,0 +1,27 @@
+/.agent/
+/.agents/
+
+# Keep the ranked product snapshot in Git.
+/auudrebag.vn/*
+!/auudrebag.vn/danh-muc.json
+!/auudrebag.vn/top-20.json
+!/auudrebag.vn/29862323399/
+!/auudrebag.vn/27170304353/
+!/auudrebag.vn/26762207501/
+!/auudrebag.vn/25991450803/
+!/auudrebag.vn/25988246884/
+!/auudrebag.vn/24542422451/
+!/auudrebag.vn/29462210073/
+!/auudrebag.vn/42908810828/
+!/auudrebag.vn/27016110016/
+!/auudrebag.vn/40967462995/
+!/auudrebag.vn/43428215823/
+!/auudrebag.vn/27709908777/
+!/auudrebag.vn/40373766856/
+!/auudrebag.vn/42218333129/
+!/auudrebag.vn/27370727846/
+!/auudrebag.vn/28973236860/
+!/auudrebag.vn/26029824400/
+!/auudrebag.vn/40877423076/
+!/auudrebag.vn/24135758120/
+!/auudrebag.vn/28206489979/

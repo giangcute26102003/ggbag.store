@@ -1,0 +1,125 @@
+{
+  "itemId": 28206489979,
+  "shopId": 1313149887,
+  "name": "Auudre Cảm Giác Cao Cấp Xếp Ly Đám Mây Túi Nhỏ Nữ 2026 Phong Cách Mới Dây Xích Đeo Vai Túi",
+  "url": "https://shopee.vn/product/1313149887/28206489979",
+  "sales": {
+    "historical": 617,
+    "historicalDisplay": "617 đã bán",
+    "historicalRaw": 0,
+    "monthly": 1,
+    "monthlyDisplay": "1 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99ch13pvoi07",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-7r98o-ly99ch13pvoi07.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99ch13n2b781",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-cn-11134207-7r98o-ly99ch13n2b781.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99cgfqic2qbc",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-cn-11134207-7r98o-ly99cgfqic2qbc.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99ch13ogvn8d",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-cn-11134207-7r98o-ly99ch13ogvn8d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99cq4iby5e07",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-7r98o-ly99cq4iby5e07.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99crgsdaib58",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-7r98o-ly99crgsdaib58.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99clchbomr30",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-7r98o-ly99clchbomr30.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99clchbov629",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-7r98o-ly99clchbov629.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99clcrba0j93",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-7r98o-ly99clcrba0j93.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99fawmk3aa0d",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-cn-11134207-7r98o-ly99fawmk3aa0d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99fcakizxva5",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-7r98o-ly99fcakizxva5.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7r98o-ly99fk6yytgiff",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/12-cn-11134207-7r98o-ly99fk6yytgiff.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.929133858267717,
+    "display": "4.9",
+    "count": 127,
+    "byStar": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 3,
+      "5": 122
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

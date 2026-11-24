@@ -1,0 +1,49 @@
+{
+  "itemId": 42908810828,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Dung Tích Lớn Nữ Màu Sắc Tương Phản Dây Xích Vai Nách Đi Làm Túi",
+  "url": "https://shopee.vn/product/1313149887/42908810828",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 699999,
+      "original": 699999
+    },
+    "saleModelId": 285740464054,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Vàng nâu",
+          "Nâu",
+          "Màu xám",
+          "Đen"
+        ],
+        "images": [
+          "sg-11134201-7rdx6-mc91tpl764tu56",
+          "cn-11134207-7ras8-mc91torsabyl38",
+          "cn-11134207-7ras8-mc91tpe9dfyl0b",
+          "cn-11134207-7ras8-mc91tpe9dfy4e5"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

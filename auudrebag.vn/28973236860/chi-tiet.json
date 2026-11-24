@@ -1,0 +1,49 @@
+{
+  "itemId": 28973236860,
+  "shopId": 1313149887,
+  "name": "Túi đeo nách một vai màu đỏ Auudre Nữ 2026 Túi nhỏ làm việc phong cách mới",
+  "url": "https://shopee.vn/product/1313149887/28973236860",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 247447627106,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Trắng nhạt với mặt dây chuyền",
+          "Rượu vang đỏ với mặt dây chuyề",
+          "Màu nâu với mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m4u4c7bh9loxf4",
+          "cn-11134207-7ras8-m4u4c7xycp86d1",
+          "cn-11134207-7ras8-m4u4cdeocu1d3d",
+          "cn-11134207-7ras8-m4u4ci0bmf1yf9"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

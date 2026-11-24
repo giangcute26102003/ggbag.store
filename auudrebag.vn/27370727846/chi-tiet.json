@@ -1,0 +1,49 @@
+{
+  "itemId": 27370727846,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Xô Di Động Nữ 2026 Phong Cách Mới Xuân Hè Túi Messenger Túi Nhỏ",
+  "url": "https://shopee.vn/product/1313149887/27370727846",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 233589640753,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Trắng nhạt với mặt dây chuyền",
+          "Màu nâu với mặt dây chuyền",
+          "Mặt dây chuyền cà phê đậm"
+        ],
+        "images": [
+          "sg-11134201-7rfgq-m3rk24g0ib53cf",
+          "cn-11134207-7ras8-m3rk1ll23vu709",
+          "sg-11134201-7rfi4-m3rk2cu685e625",
+          "sg-11134201-7rfhj-m3rk2evf8yefb6"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

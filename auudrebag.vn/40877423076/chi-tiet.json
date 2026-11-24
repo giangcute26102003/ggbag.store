@@ -1,0 +1,47 @@
+{
+  "itemId": 40877423076,
+  "shopId": 1313149887,
+  "name": "Auudre Túi đeo nách một vai dung tích lớn dành cho nữ đi lại đeo chéo",
+  "url": "https://shopee.vn/product/1313149887/40877423076",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 659999,
+      "original": 659999
+    },
+    "saleModelId": 435332646154,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Mặt dây chuyền cà phê đậm",
+          "Màu nâu với mặt dây chuyền",
+          "Màu đen với mặt dây chuyền"
+        ],
+        "images": [
+          "sg-11134201-81zv3-mik0i7kebv2f2f",
+          "sg-11134201-81zvm-mik0i9s9hdkze7",
+          "sg-11134201-81ztv-mik0ibfh24g12a"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

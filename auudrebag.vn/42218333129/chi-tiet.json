@@ -1,0 +1,49 @@
+{
+  "itemId": 42218333129,
+  "shopId": 1313149887,
+  "name": "Túi xách nữ kết cấu cao cấp Auudre Túi nhỏ một vai Messenger",
+  "url": "https://shopee.vn/product/1313149887/42218333129",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 301506065456,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Trắng với mặt dây chuyền",
+          "Màu đỏ với mặt dây chuyền",
+          "Mặt dây chuyền cà phê đậm"
+        ],
+        "images": [
+          "cn-11134207-820l4-mefbzjwi5yiqf7",
+          "cn-11134207-820l4-mefbzlgbgj5w09",
+          "cn-11134207-820l4-mefbzmru6m85c1",
+          "cn-11134207-820l4-mefbzoi926tdca"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

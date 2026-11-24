@@ -1,0 +1,20 @@
+{
+  "itemId": 25988246884,
+  "shopId": 1313149887,
+  "summary": {
+    "average": 4.93006993006993,
+    "display": "4.9",
+    "count": 286,
+    "byStar": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 10,
+      "5": 272
+    },
+    "source": "shop/rcmd_items"
+  },
+  "reviews": [],
+  "relatedReviews": [],
+  "reviewPage": null
+}

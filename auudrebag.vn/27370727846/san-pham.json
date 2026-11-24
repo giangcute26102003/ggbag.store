@@ -1,0 +1,132 @@
+{
+  "itemId": 27370727846,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Xô Di Động Nữ 2026 Phong Cách Mới Xuân Hè Túi Messenger Túi Nhỏ",
+  "url": "https://shopee.vn/product/1313149887/27370727846",
+  "sales": {
+    "historical": 894,
+    "historicalDisplay": "894 đã bán",
+    "historicalRaw": 0,
+    "monthly": 4,
+    "monthlyDisplay": "4 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjupqwtrsfa6",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-7ras8-m3rjupqwtrsfa6.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjupqwsdcm42",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-cn-11134207-7ras8-m3rjupqwsdcm42.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjupqwtrx2a9",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-cn-11134207-7ras8-m3rjupqwtrx2a9.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjupvmlgq777",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-cn-11134207-7ras8-m3rjupvmlgq777.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjupqwsd7z66",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-7ras8-m3rjupqwsd7z66.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjw30qol1y0f",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-7ras8-m3rjw30qol1y0f.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjw30qokxb80",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-7ras8-m3rjw30qokxb80.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjw1yg8m8me9",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-7ras8-m3rjw1yg8m8me9.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rjw1zk6zn38c",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-7ras8-m3rjw1zk6zn38c.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rfgq-m3rk24g0ib53cf",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-sg-11134201-7rfgq-m3rk24g0ib53cf.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m3rk1ll23vu709",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-7ras8-m3rk1ll23vu709.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rfi4-m3rk2cu685e625",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/12-sg-11134201-7rfi4-m3rk2cu685e625.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rfhj-m3rk2evf8yefb6",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/13-sg-11134201-7rfhj-m3rk2evf8yefb6.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.897058823529412,
+    "display": "4.9",
+    "count": 136,
+    "byStar": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 8,
+      "5": 125
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

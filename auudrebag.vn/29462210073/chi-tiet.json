@@ -1,0 +1,45 @@
+{
+  "itemId": 29462210073,
+  "shopId": 1313149887,
+  "name": "Túi xách Auudre Túi xách nữ 2026 Phong cách mới Xuân hè đeo vai Túi nhỏ",
+  "url": "https://shopee.vn/product/1313149887/29462210073",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100094
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 207831257649,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Cà phê ruy băng mặt dây chuyền"
+        ],
+        "images": [
+          "sg-11134201-7rdwr-m0iqtfvwnn4901",
+          "cn-11134207-7ras8-m0iqtjyep9s73b"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

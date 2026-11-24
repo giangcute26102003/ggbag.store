@@ -1,0 +1,118 @@
+{
+  "itemId": 40967462995,
+  "shopId": 1313149887,
+  "name": "Auudre Retro Dung Tích Lớn Một Vai Nách Túi Nữ Đi Lại Baguette Túi",
+  "url": "https://shopee.vn/product/1313149887/40967462995",
+  "sales": {
+    "historical": null,
+    "historicalDisplay": "1k+ đã bán",
+    "historicalRaw": 0,
+    "monthly": 78,
+    "monthlyDisplay": "78 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yjw4dzu2t5c",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-820l4-me7yjw4dzu2t5c.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yjw4c5tds90",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-cn-11134207-820l4-me7yjw4c5tds90.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yjw4islxfe2",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-cn-11134207-820l4-me7yjw4islxfe2.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yjw4e18n911",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-cn-11134207-820l4-me7yjw4e18n911.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yjw4f1rep89",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-820l4-me7yjw4f1rep89.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yk67jjxmo77",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-820l4-me7yk67jjxmo77.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yk65y1gjrb1",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-820l4-me7yk65y1gjrb1.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yk648qqdg30",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-820l4-me7yk648qqdg30.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7yk654jj7q4e",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-820l4-me7yk654jj7q4e.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-me7z7106r9q97a",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-cn-11134207-820l4-me7z7106r9q97a.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mg64xdp137yl2e",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-820l4-mg64xdp137yl2e.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.875,
+    "display": "4.9",
+    "count": 144,
+    "byStar": {
+      "1": 1,
+      "2": 0,
+      "3": 4,
+      "4": 6,
+      "5": 133
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "itemId": 42218333129,
+  "shopId": 1313149887,
+  "name": "Túi xách nữ kết cấu cao cấp Auudre Túi nhỏ một vai Messenger",
+  "url": "https://shopee.vn/product/1313149887/42218333129",
+  "sales": {
+    "historical": 902,
+    "historicalDisplay": "902 đã bán",
+    "historicalRaw": 0,
+    "monthly": 17,
+    "monthlyDisplay": "17 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbvzghbeo700",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-820l4-mefbvzghbeo700.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-824j0-mefbwesxn30ga0",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-sg-11134201-824j0-mefbwesxn30ga0.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-824in-mefbwer9sbuv8a",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-sg-11134201-824in-mefbwer9sbuv8a.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-824gy-mefbweqpoyyv89",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-sg-11134201-824gy-mefbweqpoyyv89.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbvzgqeozme0",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-820l4-mefbvzgqeozme0.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbyajz0yyo51",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-820l4-mefbyajz0yyo51.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbyat4qdq81d",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-820l4-mefbyat4qdq81d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/sg-11134201-824ie-mefbyoqwwm4h8d",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-sg-11134201-824ie-mefbyoqwwm4h8d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbyagjezuv2a",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-820l4-mefbyagjezuv2a.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbzjwi5yiqf7",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-cn-11134207-820l4-mefbzjwi5yiqf7.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbzlgbgj5w09",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-820l4-mefbzlgbgj5w09.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbzmru6m85c1",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/12-cn-11134207-820l4-mefbzmru6m85c1.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefbzoi926tdca",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/13-cn-11134207-820l4-mefbzoi926tdca.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.932098765432099,
+    "display": "4.9",
+    "count": 162,
+    "byStar": {
+      "1": 1,
+      "2": 0,
+      "3": 2,
+      "4": 3,
+      "5": 156
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "itemId": 24542422451,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Dung Tích Lớn Nữ 2026 Phong Cách Mới Đi Chơi Đi Làm Túi Đeo Vai Túi Tote",
+  "url": "https://shopee.vn/product/1313149887/24542422451",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 649999,
+      "original": 649999
+    },
+    "saleModelId": 242829573844,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Màu be với mặt dây chuyền",
+          "Màu xám đậm với mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m70jglovqfvs59",
+          "cn-11134207-7ras8-m70jgjsciqa35e"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

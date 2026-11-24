@@ -1,0 +1,49 @@
+{
+  "itemId": 40373766856,
+  "shopId": 1313149887,
+  "name": "Auudre Premium Retro Túi Nách Vai Dung Tích Lớn Túi Đi Làm",
+  "url": "https://shopee.vn/product/1313149887/40373766856",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 649999,
+      "original": 649999
+    },
+    "saleModelId": 276930289453,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Màu nâu với mặt dây chuyền",
+          "Mặt dây chuyền cà phê đậm",
+          "Màu đỏ với mặt dây chuyền",
+          "Màu đen với mặt dây chuyền"
+        ],
+        "images": [
+          "sg-11134201-824hq-mfmcwx1dmosq55",
+          "sg-11134201-824ij-mfmcwynbmtxna3",
+          "sg-11134201-824iy-mfmcx3ohx1qk9d",
+          "sg-11134201-824i3-mfmcx0rpaux85d"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

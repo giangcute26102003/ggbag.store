@@ -1,0 +1,421 @@
+{
+  "shopId": 1313149887,
+  "asOf": "2026-11-20T03:11:06.025Z",
+  "ranking": {
+    "metric": "historical_sold",
+    "roundedValues": "D?ng c?n d??i m? Shopee hi?n th?, v? d? 3k+ = ?t nh?t 3.000.",
+    "tieBreak": [
+      "rating_count_desc",
+      "item_id_asc"
+    ]
+  },
+  "summary": {
+    "count": 20,
+    "withFullDetails": 2,
+    "withDescriptions": 2,
+    "withRatingSummary": 20,
+    "images": 276
+  },
+  "products": [
+    {
+      "rank": 1,
+      "itemId": 29862323399,
+      "name": "Auudre Túi Dung Tích Lớn Nữ 2026 Phong Cách Mới Xuân Hè Túi Tote Một Vai",
+      "url": "https://shopee.vn/product/1313149887/29862323399",
+      "soldDisplay": "3k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 3000,
+      "ratingAverage": 4.877521613832853,
+      "ratingCount": 694,
+      "detailLevel": "listing",
+      "imagesSaved": 12,
+      "files": {
+        "product": "29862323399/san-pham.json",
+        "detail": "29862323399/chi-tiet.json",
+        "ratings": "29862323399/danh-gia.json",
+        "description": null,
+        "images": "29862323399/anh/"
+      }
+    },
+    {
+      "rank": 2,
+      "itemId": 27170304353,
+      "name": "Túi xách Auudre Túi xách nữ 2026 Phong cách mới Xuân hè Túi cao cấp nhỏ",
+      "url": "https://shopee.vn/product/1313149887/27170304353",
+      "soldDisplay": "3k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 3000,
+      "ratingAverage": 4.802698145025295,
+      "ratingCount": 593,
+      "detailLevel": "full",
+      "imagesSaved": 25,
+      "files": {
+        "product": "27170304353/san-pham.json",
+        "detail": "27170304353/chi-tiet.json",
+        "ratings": "27170304353/danh-gia.json",
+        "description": "27170304353/mo-ta.txt",
+        "images": "27170304353/anh/"
+      }
+    },
+    {
+      "rank": 3,
+      "itemId": 26762207501,
+      "name": "Auudre Túi Nách Một Vai Nữ 2026 Phong Cách Mới Xuân Hè Đi Lại Túi Xách",
+      "url": "https://shopee.vn/product/1313149887/26762207501",
+      "soldDisplay": "2k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 2000,
+      "ratingAverage": 4.854640980735551,
+      "ratingCount": 571,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "26762207501/san-pham.json",
+        "detail": "26762207501/chi-tiet.json",
+        "ratings": "26762207501/danh-gia.json",
+        "description": null,
+        "images": "26762207501/anh/"
+      }
+    },
+    {
+      "rank": 4,
+      "itemId": 25991450803,
+      "name": "Auudre Niche Design Túi Gối Di Động Nữ 2026 Phong Cách Mới Đi Làm Túi Messenger",
+      "url": "https://shopee.vn/product/1313149887/25991450803",
+      "soldDisplay": "2k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 2000,
+      "ratingAverage": 4.793478260869565,
+      "ratingCount": 368,
+      "detailLevel": "full",
+      "imagesSaved": 25,
+      "files": {
+        "product": "25991450803/san-pham.json",
+        "detail": "25991450803/chi-tiet.json",
+        "ratings": "25991450803/danh-gia.json",
+        "description": "25991450803/mo-ta.txt",
+        "images": "25991450803/anh/"
+      }
+    },
+    {
+      "rank": 5,
+      "itemId": 25988246884,
+      "name": "Auudre Túi đeo nách một vai dung tích lớn dành cho nữ 2026 Túi Baguette đi lại phong cách mới",
+      "url": "https://shopee.vn/product/1313149887/25988246884",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.93006993006993,
+      "ratingCount": 286,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "25988246884/san-pham.json",
+        "detail": "25988246884/chi-tiet.json",
+        "ratings": "25988246884/danh-gia.json",
+        "description": null,
+        "images": "25988246884/anh/"
+      }
+    },
+    {
+      "rank": 6,
+      "itemId": 24542422451,
+      "name": "Auudre Túi Dung Tích Lớn Nữ 2026 Phong Cách Mới Đi Chơi Đi Làm Túi Đeo Vai Túi Tote",
+      "url": "https://shopee.vn/product/1313149887/24542422451",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.941860465116279,
+      "ratingCount": 258,
+      "detailLevel": "listing",
+      "imagesSaved": 11,
+      "files": {
+        "product": "24542422451/san-pham.json",
+        "detail": "24542422451/chi-tiet.json",
+        "ratings": "24542422451/danh-gia.json",
+        "description": null,
+        "images": "24542422451/anh/"
+      }
+    },
+    {
+      "rank": 7,
+      "itemId": 29462210073,
+      "name": "Túi xách Auudre Túi xách nữ 2026 Phong cách mới Xuân hè đeo vai Túi nhỏ",
+      "url": "https://shopee.vn/product/1313149887/29462210073",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.868181818181818,
+      "ratingCount": 220,
+      "detailLevel": "listing",
+      "imagesSaved": 11,
+      "files": {
+        "product": "29462210073/san-pham.json",
+        "detail": "29462210073/chi-tiet.json",
+        "ratings": "29462210073/danh-gia.json",
+        "description": null,
+        "images": "29462210073/anh/"
+      }
+    },
+    {
+      "rank": 8,
+      "itemId": 42908810828,
+      "name": "Auudre Túi Dung Tích Lớn Nữ Màu Sắc Tương Phản Dây Xích Vai Nách Đi Làm Túi",
+      "url": "https://shopee.vn/product/1313149887/42908810828",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.887323943661972,
+      "ratingCount": 213,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "42908810828/san-pham.json",
+        "detail": "42908810828/chi-tiet.json",
+        "ratings": "42908810828/danh-gia.json",
+        "description": null,
+        "images": "42908810828/anh/"
+      }
+    },
+    {
+      "rank": 9,
+      "itemId": 27016110016,
+      "name": "Auudre Túi đeo nách một vai nữ 2026 Túi gối đeo chéo phong cách mới",
+      "url": "https://shopee.vn/product/1313149887/27016110016",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.785234899328859,
+      "ratingCount": 149,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "27016110016/san-pham.json",
+        "detail": "27016110016/chi-tiet.json",
+        "ratings": "27016110016/danh-gia.json",
+        "description": null,
+        "images": "27016110016/anh/"
+      }
+    },
+    {
+      "rank": 10,
+      "itemId": 40967462995,
+      "name": "Auudre Retro Dung Tích Lớn Một Vai Nách Túi Nữ Đi Lại Baguette Túi",
+      "url": "https://shopee.vn/product/1313149887/40967462995",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.875,
+      "ratingCount": 144,
+      "detailLevel": "listing",
+      "imagesSaved": 11,
+      "files": {
+        "product": "40967462995/san-pham.json",
+        "detail": "40967462995/chi-tiet.json",
+        "ratings": "40967462995/danh-gia.json",
+        "description": null,
+        "images": "40967462995/anh/"
+      }
+    },
+    {
+      "rank": 11,
+      "itemId": 43428215823,
+      "name": "Túi đeo vai xích kim cương Auudre Túi đeo chéo thời trang nữ Túi vuông nhỏ",
+      "url": "https://shopee.vn/product/1313149887/43428215823",
+      "soldDisplay": "1k+ đã bán",
+      "soldExact": null,
+      "soldLowerBound": 1000,
+      "ratingAverage": 4.777777777777778,
+      "ratingCount": 117,
+      "detailLevel": "listing",
+      "imagesSaved": 15,
+      "files": {
+        "product": "43428215823/san-pham.json",
+        "detail": "43428215823/chi-tiet.json",
+        "ratings": "43428215823/danh-gia.json",
+        "description": null,
+        "images": "43428215823/anh/"
+      }
+    },
+    {
+      "rank": 12,
+      "itemId": 27709908777,
+      "name": "Auudre Retro Túi Nữ 2026 Phong Cách Mới Xuân Hè Phù Hợp Với Một Vai Túi Túi Vuông Nhỏ",
+      "url": "https://shopee.vn/product/1313149887/27709908777",
+      "soldDisplay": "944 đã bán",
+      "soldExact": 944,
+      "soldLowerBound": 944,
+      "ratingAverage": 4.7847533632287,
+      "ratingCount": 223,
+      "detailLevel": "listing",
+      "imagesSaved": 12,
+      "files": {
+        "product": "27709908777/san-pham.json",
+        "detail": "27709908777/chi-tiet.json",
+        "ratings": "27709908777/danh-gia.json",
+        "description": null,
+        "images": "27709908777/anh/"
+      }
+    },
+    {
+      "rank": 13,
+      "itemId": 40373766856,
+      "name": "Auudre Premium Retro Túi Nách Vai Dung Tích Lớn Túi Đi Làm",
+      "url": "https://shopee.vn/product/1313149887/40373766856",
+      "soldDisplay": "920 đã bán",
+      "soldExact": 920,
+      "soldLowerBound": 920,
+      "ratingAverage": 4.86231884057971,
+      "ratingCount": 138,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "40373766856/san-pham.json",
+        "detail": "40373766856/chi-tiet.json",
+        "ratings": "40373766856/danh-gia.json",
+        "description": null,
+        "images": "40373766856/anh/"
+      }
+    },
+    {
+      "rank": 14,
+      "itemId": 42218333129,
+      "name": "Túi xách nữ kết cấu cao cấp Auudre Túi nhỏ một vai Messenger",
+      "url": "https://shopee.vn/product/1313149887/42218333129",
+      "soldDisplay": "902 đã bán",
+      "soldExact": 902,
+      "soldLowerBound": 902,
+      "ratingAverage": 4.932098765432099,
+      "ratingCount": 162,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "42218333129/san-pham.json",
+        "detail": "42218333129/chi-tiet.json",
+        "ratings": "42218333129/danh-gia.json",
+        "description": null,
+        "images": "42218333129/anh/"
+      }
+    },
+    {
+      "rank": 15,
+      "itemId": 27370727846,
+      "name": "Auudre Túi Xô Di Động Nữ 2026 Phong Cách Mới Xuân Hè Túi Messenger Túi Nhỏ",
+      "url": "https://shopee.vn/product/1313149887/27370727846",
+      "soldDisplay": "894 đã bán",
+      "soldExact": 894,
+      "soldLowerBound": 894,
+      "ratingAverage": 4.897058823529412,
+      "ratingCount": 136,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "27370727846/san-pham.json",
+        "detail": "27370727846/chi-tiet.json",
+        "ratings": "27370727846/danh-gia.json",
+        "description": null,
+        "images": "27370727846/anh/"
+      }
+    },
+    {
+      "rank": 16,
+      "itemId": 28973236860,
+      "name": "Túi đeo nách một vai màu đỏ Auudre Nữ 2026 Túi nhỏ làm việc phong cách mới",
+      "url": "https://shopee.vn/product/1313149887/28973236860",
+      "soldDisplay": "839 đã bán",
+      "soldExact": 839,
+      "soldLowerBound": 839,
+      "ratingAverage": 4.909090909090909,
+      "ratingCount": 154,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "28973236860/san-pham.json",
+        "detail": "28973236860/chi-tiet.json",
+        "ratings": "28973236860/danh-gia.json",
+        "description": null,
+        "images": "28973236860/anh/"
+      }
+    },
+    {
+      "rank": 17,
+      "itemId": 26029824400,
+      "name": "Túi xách nữ cao cấp một vai cỡ lớn Auudre 2026 Túi Tote phù hợp thời trang phong cách mới",
+      "url": "https://shopee.vn/product/1313149887/26029824400",
+      "soldDisplay": "797 đã bán",
+      "soldExact": 797,
+      "soldLowerBound": 797,
+      "ratingAverage": 4.751677852348993,
+      "ratingCount": 149,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "26029824400/san-pham.json",
+        "detail": "26029824400/chi-tiet.json",
+        "ratings": "26029824400/danh-gia.json",
+        "description": null,
+        "images": "26029824400/anh/"
+      }
+    },
+    {
+      "rank": 18,
+      "itemId": 40877423076,
+      "name": "Auudre Túi đeo nách một vai dung tích lớn dành cho nữ đi lại đeo chéo",
+      "url": "https://shopee.vn/product/1313149887/40877423076",
+      "soldDisplay": "791 đã bán",
+      "soldExact": 791,
+      "soldLowerBound": 791,
+      "ratingAverage": 4.955,
+      "ratingCount": 200,
+      "detailLevel": "listing",
+      "imagesSaved": 12,
+      "files": {
+        "product": "40877423076/san-pham.json",
+        "detail": "40877423076/chi-tiet.json",
+        "ratings": "40877423076/danh-gia.json",
+        "description": null,
+        "images": "40877423076/anh/"
+      }
+    },
+    {
+      "rank": 19,
+      "itemId": 24135758120,
+      "name": "Auudre Túi Nách Một Vai Nữ 2026 Phong Cách Mới Xuân Hè Kết Cấu Đi Lại Túi Messenger",
+      "url": "https://shopee.vn/product/1313149887/24135758120",
+      "soldDisplay": "665 đã bán",
+      "soldExact": 665,
+      "soldLowerBound": 665,
+      "ratingAverage": 4.823529411764706,
+      "ratingCount": 136,
+      "detailLevel": "listing",
+      "imagesSaved": 13,
+      "files": {
+        "product": "24135758120/san-pham.json",
+        "detail": "24135758120/chi-tiet.json",
+        "ratings": "24135758120/danh-gia.json",
+        "description": null,
+        "images": "24135758120/anh/"
+      }
+    },
+    {
+      "rank": 20,
+      "itemId": 28206489979,
+      "name": "Auudre Cảm Giác Cao Cấp Xếp Ly Đám Mây Túi Nhỏ Nữ 2026 Phong Cách Mới Dây Xích Đeo Vai Túi",
+      "url": "https://shopee.vn/product/1313149887/28206489979",
+      "soldDisplay": "617 đã bán",
+      "soldExact": 617,
+      "soldLowerBound": 617,
+      "ratingAverage": 4.929133858267717,
+      "ratingCount": 127,
+      "detailLevel": "listing",
+      "imagesSaved": 12,
+      "files": {
+        "product": "28206489979/san-pham.json",
+        "detail": "28206489979/chi-tiet.json",
+        "ratings": "28206489979/danh-gia.json",
+        "description": null,
+        "images": "28206489979/anh/"
+      }
+    }
+  ]
+}

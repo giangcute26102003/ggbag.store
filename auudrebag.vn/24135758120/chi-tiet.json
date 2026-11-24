@@ -1,0 +1,49 @@
+{
+  "itemId": 24135758120,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Nách Một Vai Nữ 2026 Phong Cách Mới Xuân Hè Kết Cấu Đi Lại Túi Messenger",
+  "url": "https://shopee.vn/product/1313149887/24135758120",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 233194575814,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "咖色",
+          "Nâu",
+          "Đen",
+          "Đỏ"
+        ],
+        "images": [
+          "cn-11134207-7r98o-lzuh2qqvrptfb3",
+          "cn-11134207-7r98o-lzuh2qqvrq1u14",
+          "cn-11134207-7r98o-lzuh2qqvt4mae6",
+          "cn-11134207-7ras8-mcg52if9zbsy66"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

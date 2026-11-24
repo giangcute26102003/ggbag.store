@@ -1,0 +1,49 @@
+{
+  "itemId": 25988246884,
+  "shopId": 1313149887,
+  "name": "Auudre Túi đeo nách một vai dung tích lớn dành cho nữ 2026 Túi Baguette đi lại phong cách mới",
+  "url": "https://shopee.vn/product/1313149887/25988246884",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 252008057660,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Trắng nhạt với mặt dây chuyền",
+          "Màu nâu với mặt dây chuyền",
+          "Cà phê ruy băng mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m2ge5j50ac5wb9",
+          "cn-11134207-7ras8-m2ge5r2so4n21e",
+          "cn-11134207-7ras8-m2ge60ruhbtg3f",
+          "cn-11134207-7ras8-m2ge698i3ibi95"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

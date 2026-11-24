@@ -1,0 +1,47 @@
+{
+  "itemId": 27709908777,
+  "shopId": 1313149887,
+  "name": "Auudre Retro Túi Nữ 2026 Phong Cách Mới Xuân Hè Phù Hợp Với Một Vai Túi Túi Vuông Nhỏ",
+  "url": "https://shopee.vn/product/1313149887/27709908777",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 246510854319,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen",
+          "Đỏ",
+          "Nâu"
+        ],
+        "images": [
+          "sg-11134201-7rdxo-lzocly4v50rsf2",
+          "sg-11134201-7rdvo-lzocm273714288",
+          "sg-11134201-7rdx2-lzocm6mwp5po60"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

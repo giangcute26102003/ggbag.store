@@ -1,0 +1,146 @@
+{
+  "itemId": 43428215823,
+  "shopId": 1313149887,
+  "name": "Túi đeo vai xích kim cương Auudre Túi đeo chéo thời trang nữ Túi vuông nhỏ",
+  "url": "https://shopee.vn/product/1313149887/43428215823",
+  "sales": {
+    "historical": null,
+    "historicalDisplay": "1k+ đã bán",
+    "historicalRaw": 0,
+    "monthly": 95,
+    "monthlyDisplay": "95 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrqlf0lxc456",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-820l4-mjrrqlf0lxc456.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrqlpek83nf1",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-cn-11134207-820l4-mjrrqlpek83nf1.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrqlpeeltucd",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-cn-11134207-820l4-mjrrqlpeeltucd.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrqlevjbif0b",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-cn-11134207-820l4-mjrrqlevjbif0b.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrqleusmpu51",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-820l4-mjrrqleusmpu51.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrr2ydwl4z70",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-820l4-mjrrr2ydwl4z70.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrr2yo4lxecd",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-820l4-mjrrr2yo4lxecd.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrr2ydze9v6b",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-820l4-mjrrr2ydze9v6b.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrrr2ydxzpf45",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-820l4-mjrrr2ydxzpf45.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs1z2j8xs69e",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-cn-11134207-820l4-mjrs1z2j8xs69e.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs1zwwp8n7e9",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-820l4-mjrs1zwwp8n7e9.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs23ahtudj73",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/12-cn-11134207-820l4-mjrs23ahtudj73.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs29s0e39e5e",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/13-cn-11134207-820l4-mjrs29s0e39e5e.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs2e7r4hdtba",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/14-cn-11134207-820l4-mjrs2e7r4hdtba.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mjrs2fl1reo05c",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/15-cn-11134207-820l4-mjrs2fl1reo05c.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.777777777777778,
+    "display": "4.8",
+    "count": 117,
+    "byStar": {
+      "1": 2,
+      "2": 1,
+      "3": 4,
+      "4": 7,
+      "5": 103
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

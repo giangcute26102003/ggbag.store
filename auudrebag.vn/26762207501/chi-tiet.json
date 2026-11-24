@@ -1,0 +1,49 @@
+{
+  "itemId": 26762207501,
+  "shopId": 1313149887,
+  "name": "Auudre Túi Nách Một Vai Nữ 2026 Phong Cách Mới Xuân Hè Đi Lại Túi Xách",
+  "url": "https://shopee.vn/product/1313149887/26762207501",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 649999,
+      "original": 649999
+    },
+    "saleModelId": 215415208308,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Đen với mặt dây chuyền",
+          "Mặt dây chuyền sô cô la ruy bă",
+          "Encore Red với mặt dây chuyền",
+          "Cà phê ruy băng mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m0irdx47t4nbc6",
+          "cn-11134207-7ras8-m0irdx47t3ym44",
+          "cn-11134207-7ras8-m0irdx4rsbev51",
+          "cn-11134207-7ras8-m0ire0e50jm67c"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}

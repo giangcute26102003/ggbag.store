@@ -1,0 +1,132 @@
+{
+  "itemId": 28973236860,
+  "shopId": 1313149887,
+  "name": "Túi đeo nách một vai màu đỏ Auudre Nữ 2026 Túi nhỏ làm việc phong cách mới",
+  "url": "https://shopee.vn/product/1313149887/28973236860",
+  "sales": {
+    "historical": 839,
+    "historicalDisplay": "839 đã bán",
+    "historicalRaw": 0,
+    "monthly": 1,
+    "monthlyDisplay": "1 đã bán/tháng",
+    "monthlyRaw": 0,
+    "source": "shop/rcmd_items"
+  },
+  "detailAvailable": false,
+  "detailError": "Không lấy được chi tiết từ API Shopee",
+  "descriptionFile": null,
+  "descriptionText": null,
+  "descriptionParagraphs": [],
+  "images": [
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4let860b557",
+      "roles": [
+        "bia",
+        "san_pham"
+      ],
+      "file": "anh/01-cn-11134207-7ras8-m4u4let860b557.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lem0hyxd81",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/02-cn-11134207-7ras8-m4u4lem0hyxd81.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lem0hygmc7",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/03-cn-11134207-7ras8-m4u4lem0hygmc7.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lem0gjw623",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/04-cn-11134207-7ras8-m4u4lem0gjw623.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lem0gkcx7a",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/05-cn-11134207-7ras8-m4u4lem0gkcx7a.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lggbrid29b",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/06-cn-11134207-7ras8-m4u4lggbrid29b.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lghzp34h7d",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/07-cn-11134207-7ras8-m4u4lghzp34h7d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lgitnut255",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/08-cn-11134207-7ras8-m4u4lgitnut255.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4lgjxm8sx51",
+      "roles": [
+        "san_pham"
+      ],
+      "file": "anh/09-cn-11134207-7ras8-m4u4lgjxm8sx51.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4c7bh9loxf4",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/10-cn-11134207-7ras8-m4u4c7bh9loxf4.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4c7xycp86d1",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/11-cn-11134207-7ras8-m4u4c7xycp86d1.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4cdeocu1d3d",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/12-cn-11134207-7ras8-m4u4cdeocu1d3d.jpg"
+    },
+    {
+      "url": "https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m4u4ci0bmf1yf9",
+      "roles": [
+        "phan_loai"
+      ],
+      "file": "anh/13-cn-11134207-7ras8-m4u4ci0bmf1yf9.jpg"
+    }
+  ],
+  "detailFile": "chi-tiet.json",
+  "detailLevel": "listing",
+  "rating": {
+    "average": 4.909090909090909,
+    "display": "4.9",
+    "count": 154,
+    "byStar": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 10,
+      "5": 142
+    },
+    "source": "shop/rcmd_items",
+    "file": "danh-gia.json",
+    "reviewsSaved": 0,
+    "relatedReviewsSaved": 0
+  }
+}

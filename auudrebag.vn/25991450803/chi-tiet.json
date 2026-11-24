@@ -1,0 +1,480 @@
+{
+  "itemId": 25991450803,
+  "shopId": 1313149887,
+  "name": "Auudre Niche Design Túi Gối Di Động Nữ 2026 Phong Cách Mới Đi Làm Túi Messenger",
+  "url": "https://shopee.vn/product/1313149887/25991450803",
+  "source": "shopee.vn/product-page",
+  "level": "full",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 659999,
+      "original": 659999
+    },
+    "saleModelId": 166967369356,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Mơ với mặt dây chuyền",
+          "Đen với mặt dây chuyền",
+          "Màu hồng với mặt dây chuyền",
+          "Trắng với mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m68aaiggs74h1b",
+          "cn-11134207-7ras8-m68aaj69qf920b",
+          "cn-11134207-7ras8-m68aaos9iuc165",
+          "sg-11134201-7rcfd-m68abe8ga3im86"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": {
+    "title": "Auudre Niche Design Túi Gối Di Động Nữ 2026 Phong Cách Mới Đi Làm Túi Messenger",
+    "condition": 1,
+    "brand": "AUUDRE ADVANCED CUSTOM",
+    "brandId": 4565388,
+    "categoryId": 100016,
+    "categories": [
+      {
+        "catid": 11035761,
+        "display_name": "Túi Ví Nữ",
+        "no_sub": false,
+        "is_default_subcat": false
+      },
+      {
+        "catid": 11035772,
+        "display_name": "Túi Đeo Chéo & Túi Đeo Vai",
+        "no_sub": true,
+        "is_default_subcat": false
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Kho",
+        "value": "CÒN HÀNG",
+        "id": null,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 7,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Thương hiệu",
+        "value": "AUUDRE ADVANCED CUSTOM",
+        "id": null,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": "/search?brands=4565388",
+        "brand_id": 4565388,
+        "full_url": "https://shopee.vn/search?brands=4565388",
+        "type": 1,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Chất liệu",
+        "value": "Khác",
+        "id": 100134,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": 1,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Kích cỡ túi",
+        "value": "Khác",
+        "id": 100218,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Kết cấu da",
+        "value": "Trơn",
+        "id": 100213,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Loại da",
+        "value": "Khác",
+        "id": 100204,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Da ngoài",
+        "value": "Bóng",
+        "id": 100203,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Mẫu",
+        "value": "Trơn",
+        "id": 100162,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Hạn bảo hành",
+        "value": "1 tháng",
+        "id": 100121,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Xuất xứ",
+        "value": "Trung Quốc",
+        "id": 100037,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Kiểu túi",
+        "value": "Khác",
+        "id": 100216,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Dịp",
+        "value": "Khác",
+        "id": 100155,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Mùa",
+        "value": "Mùa xuân",
+        "id": 100163,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Bộ túi",
+        "value": "Không",
+        "id": 100221,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 5,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      },
+      {
+        "name": "Gửi từ",
+        "value": "Tỉnh Phú Thọ",
+        "id": null,
+        "is_timestamp": null,
+        "brand_option": null,
+        "val_id": null,
+        "url": null,
+        "brand_id": null,
+        "full_url": null,
+        "type": 6,
+        "item_attribute_type": null,
+        "name_tr": null,
+        "value_tr": null
+      }
+    ],
+    "shopLocation": "Tỉnh Phú Thọ",
+    "currency": "VND",
+    "price": {
+      "current": null,
+      "min": null,
+      "max": null,
+      "beforeDiscount": null
+    },
+    "stockDisplay": "CÒN HÀNG",
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Mơ với mặt dây chuyền",
+          "Đen với mặt dây chuyền",
+          "Màu hồng với mặt dây chuyền",
+          "Trắng với mặt dây chuyền"
+        ],
+        "images": [
+          "cn-11134207-7ras8-m68aaiggs74h1b",
+          "cn-11134207-7ras8-m68aaj69qf920b",
+          "cn-11134207-7ras8-m68aaos9iuc165",
+          "sg-11134201-7rcfd-m68abe8ga3im86"
+        ],
+        "properties": null,
+        "type": 0,
+        "summed_stocks": null,
+        "display_indicators": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name_tr": null,
+        "options_tr": null,
+        "selling_points": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "selling_points_tr": null
+      }
+    ],
+    "models": [
+      {
+        "modelId": 166967369358,
+        "name": "Màu hồng với mặt dây chuyền",
+        "options": [
+          2
+        ],
+        "price": null,
+        "priceBeforeDiscount": null,
+        "hasStock": null,
+        "stock": 10
+      },
+      {
+        "modelId": 166967369359,
+        "name": "Trắng với mặt dây chuyền",
+        "options": [
+          3
+        ],
+        "price": null,
+        "priceBeforeDiscount": null,
+        "hasStock": null,
+        "stock": 10
+      },
+      {
+        "modelId": 166967369356,
+        "name": "Mơ với mặt dây chuyền",
+        "options": [
+          0
+        ],
+        "price": null,
+        "priceBeforeDiscount": null,
+        "hasStock": null,
+        "stock": 10
+      },
+      {
+        "modelId": 166967369357,
+        "name": "Đen với mặt dây chuyền",
+        "options": [
+          1
+        ],
+        "price": null,
+        "priceBeforeDiscount": null,
+        "hasStock": null,
+        "stock": 10
+      }
+    ],
+    "descriptionFile": "mo-ta.txt",
+    "description": "Thương hiệu: AUUDRE\n\nKÍCH THƯỚC: 21 CM (L) 12CM (W) 16CM (H)\n\nTrọng lượng: 350G    \n\nSức chứa: Có thể đặt cuộn dây xuống, điện thoại di động, mỹ phẩm nhỏ\n",
+    "descriptionParagraphs": [
+      {
+        "text": "Thương hiệu: AUUDRE",
+        "imageUrl": null,
+        "emptyParagraphCount": null,
+        "imageFile": null
+      },
+      {
+        "text": "KÍCH THƯỚC: 21 CM (L) 12CM (W) 16CM (H)",
+        "imageUrl": null,
+        "emptyParagraphCount": null,
+        "imageFile": null
+      },
+      {
+        "text": "Trọng lượng: 350G    ",
+        "imageUrl": null,
+        "emptyParagraphCount": null,
+        "imageFile": null
+      },
+      {
+        "text": "Sức chứa: Có thể đặt cuộn dây xuống, điện thoại di động, mỹ phẩm nhỏ",
+        "imageUrl": null,
+        "emptyParagraphCount": null,
+        "imageFile": null
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2fmisbfmf1",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/15-cn-11134208-7ras8-m7am2fmisbfmf1.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2fmiqwv6b1",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/16-cn-11134208-7ras8-m7am2fmiqwv6b1.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2fmitq0262",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/17-cn-11134208-7ras8-m7am2fmitq0262.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2fmiv4ki57",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/18-cn-11134208-7ras8-m7am2fmiv4ki57.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft68q3y69",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/19-cn-11134208-7ras8-m7am2ft68q3y69.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6a4oe07",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/20-cn-11134208-7ras8-m7am2ft6a4oe07.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6bj8u75",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/21-cn-11134208-7ras8-m7am2ft6bj8u75.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6cxta85",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/22-cn-11134208-7ras8-m7am2ft6cxta85.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6ecdq90",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/23-cn-11134208-7ras8-m7am2ft6ecdq90.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6fqy640",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/24-cn-11134208-7ras8-m7am2ft6fqy640.jpg"
+      },
+      {
+        "text": null,
+        "imageUrl": "https://down-vn.img.susercontent.com/file/cn-11134208-7ras8-m7am2ft6h5im43",
+        "emptyParagraphCount": null,
+        "imageFile": "anh/25-cn-11134208-7ras8-m7am2ft6h5im43.jpg"
+      }
+    ]
+  }
+}

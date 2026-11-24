@@ -1,0 +1,47 @@
+{
+  "itemId": 28206489979,
+  "shopId": 1313149887,
+  "name": "Auudre Cảm Giác Cao Cấp Xếp Ly Đám Mây Túi Nhỏ Nữ 2026 Phong Cách Mới Dây Xích Đeo Vai Túi",
+  "url": "https://shopee.vn/product/1313149887/28206489979",
+  "source": "shop/rcmd_items",
+  "level": "listing",
+  "listing": {
+    "categoryId": 100016,
+    "category": {
+      "catid": [
+        100016,
+        100095
+      ]
+    },
+    "status": "normal",
+    "shopLocation": "Tỉnh Phú Thọ",
+    "brand": {
+      "brand_id": 4565388,
+      "display_name": "AUUDRE ADVANCED CUSTOM"
+    },
+    "isSoldOut": false,
+    "price": {
+      "currency": "VND",
+      "current": 639999,
+      "original": 639999
+    },
+    "saleModelId": 118416048159,
+    "variations": [
+      {
+        "name": "Màu sắc",
+        "options": [
+          "Trắng nhạt",
+          "Xanh dương",
+          "Đen"
+        ],
+        "images": [
+          "cn-11134207-7r98o-ly99fawmk3aa0d",
+          "cn-11134207-7r98o-ly99fcakizxva5",
+          "cn-11134207-7r98o-ly99fk6yytgiff"
+        ],
+        "type": 0
+      }
+    ]
+  },
+  "product": null
+}
