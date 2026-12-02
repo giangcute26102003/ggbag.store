@@ -2,15 +2,9 @@
 node_modules/
 
 # Runtime data: SQLite database + uploaded images/music (back these up, don't commit)
-data/
-*.db
-*.db-shm
-*.db-wal
-*.sqlite
 
 # Secrets (keep the example file)
 .env
-.env.*
 !.env.example
 
 # Logs
