@@ -60,6 +60,10 @@ export function createApp() {
   app.use('/static', express.static(path.join(config.root, 'public'), {
     index: false, dotfiles: 'deny', maxAge: config.isProd ? '7d' : 0,
   }));
+  // Browsers and iOS look for these at the site root even without a <link>.
+  for (const [route, file] of [['/favicon.ico', 'favicon.ico'], ['/apple-touch-icon.png', 'apple-touch-icon.png']]) {
+    app.get(route, (_req, res) => res.sendFile(path.join(config.root, 'public', 'icons', file), { maxAge: config.isProd ? '7d' : 0 }));
+  }
   // Uploaded media: random immutable names, served with the correct type only.
   app.use('/uploads',
     (req, res, next) => (/^\/[a-f0-9]{24}(-sm)?\.(webp|mp3)$/.test(req.path) ? next() : res.status(404).end()),

@@ -6,6 +6,7 @@
   <title><%= title %></title>
   <meta name="description" content="<%= locals.description || settings.tagline %>">
   <meta name="theme-color" content="#FAFAF9">
+  <%- include('icons') %>
   <% if (locals.canonical) { %><link rel="canonical" href="<%= canonical %>"><% } %>
   <meta property="og:type" content="<%= locals.ogType || 'website' %>">
   <meta property="og:site_name" content="<%= settings.shop_name %>">

@@ -220,3 +220,18 @@ test('prototype keys in query strings are ignored', async () => {
   assert.ok(!html.includes('native code'));
   assert.equal((await get('/admin/themes/new?preset=__proto__', { headers: { cookie } })).status, 200);
 });
+
+test('favicons are served and linked from shop and admin pages', async () => {
+  const ico = await get('/favicon.ico');
+  assert.equal(ico.status, 200);
+  assert.match(ico.headers.get('content-type'), /icon/);
+  const bytes = new Uint8Array(await ico.arrayBuffer());
+  assert.deepEqual([...bytes.slice(0, 4)], [0, 0, 1, 0]); // ICO header
+  assert.equal((await get('/apple-touch-icon.png')).headers.get('content-type'), 'image/png');
+  assert.equal((await get('/static/icons/icon-192.png')).status, 200);
+  for (const p of ['/', '/admin/login']) {
+    const html = await (await get(p)).text();
+    assert.match(html, /<link rel="icon" href="\/favicon\.ico\?v=/);
+    assert.match(html, /<link rel="apple-touch-icon"/);
+  }
+});
