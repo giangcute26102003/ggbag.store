@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title><%= locals.pageTitle || 'Quản trị' %> · <%= shopName %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600&family=Montserrat:wght@400;500;600&display=swap&subset=vietnamese">
+  <link rel="stylesheet" href="/static/css/admin.css?v=<%= assetV %>">
+  <% if (locals.extraStyle) { %><style nonce="<%= nonce %>"><%= extraStyle %></style><% } %>
+  <script src="/static/js/admin.js?v=<%= assetV %>" defer></script>
+</head>
+<body<% if (locals.csrf) { %> data-csrf="<%= csrf %>"<% } %>>
+<a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+<% if (locals.csrf) { %>
+<header class="topbar">
+  <a class="brand" href="/admin"><%- icon('bag', { size: 20 }) %><span><%= shopName %></span><small>Quản trị</small></a>
+  <nav class="nav" aria-label="Quản trị">
+    <a href="/admin" <%- path === '/admin/' || path.startsWith('/admin/products') ? 'aria-current="page"' : '' %>><%- icon('grid', { size: 18 }) %><span>Sản phẩm</span></a>
+    <a href="/admin/themes" <%- path.startsWith('/admin/themes') ? 'aria-current="page"' : '' %>><%- icon('palette', { size: 18 }) %><span>Theme</span></a>
+    <a href="/admin/settings" <%- path.startsWith('/admin/settings') || path.startsWith('/admin/password') ? 'aria-current="page"' : '' %>><%- icon('sliders', { size: 18 }) %><span>Cài đặt</span></a>
+  </nav>
+  <div class="topbar-end">
+    <a class="btn btn-ghost btn-sm" href="/" target="_blank" rel="noopener"><%- icon('external', { size: 16 }) %><span class="hide-sm">Xem web</span></a>
+    <form method="post" action="/admin/logout">
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <button class="icon-btn" type="submit" aria-label="Đăng xuất"><%- icon('logout', { size: 18 }) %></button>
+    </form>
+  </div>
+</header>
+<% } %>
+<div class="toast-region" aria-live="polite" role="status" data-toast><% if (locals.flash) { %><div class="toast"><%- icon('check', { size: 18 }) %><span><%= flash %></span></div><% } %></div>

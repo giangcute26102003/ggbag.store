@@ -1,0 +1,39 @@
+</div><%# /#page %>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand"><%= settings.shop_name %></p>
+      <p class="muted"><%= settings.tagline %></p>
+    </div>
+    <div>
+      <h2 class="footer-title">Mua hàng</h2>
+      <ul class="footer-list">
+        <li><a href="/?loai=co-san#san-pham">Hàng có sẵn</a></li>
+        <li><a href="/?loai=order#san-pham">Hàng order</a></li>
+      </ul>
+    </div>
+    <% if (channels.length) { %>
+    <div>
+      <h2 class="footer-title">Liên hệ</h2>
+      <ul class="footer-list">
+        <% channels.forEach(function (c) { %>
+          <li><a href="<%= c.url %>" target="_blank" rel="noopener noreferrer"><%- icon(c.icon, { size: 18 }) %> <%= c.label %></a></li>
+        <% }) %>
+      </ul>
+      <% if (settings.contact_note) { %><p class="muted small"><%= settings.contact_note %></p><% } %>
+    </div>
+    <% } %>
+  </div>
+  <div class="container footer-bottom muted small">© <%= new Date().getFullYear() %> <%= settings.shop_name %></div>
+</footer>
+
+<% if (theme.music) { %>
+<audio id="bgm" src="/uploads/<%= theme.music %>.mp3" loop preload="none"></audio>
+<button type="button" class="music-toggle" data-music-toggle aria-pressed="false" aria-label="Bật nhạc nền">
+  <span class="music-on"><%- icon('volume') %></span>
+  <span class="music-off"><%- icon('music') %></span>
+  <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<% } %>
+</body>
+</html>

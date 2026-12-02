@@ -1,0 +1,44 @@
+<%
+  const img = p.images[0];
+  const img2 = p.images[1];
+  const discount = p.compare_price ? Math.round((1 - p.price / p.compare_price) * 100) : 0;
+%>
+<li class="card reveal" data-card="<%= p.id %>">
+  <a class="card-link" href="/san-pham/<%= p.slug %>">
+    <div class="card-media">
+      <% if (img) { %>
+        <img class="card-img" src="/uploads/<%= img.file %>-sm.webp"
+             srcset="/uploads/<%= img.file %>-sm.webp 640w, /uploads/<%= img.file %>.webp 1600w"
+             sizes="(min-width: 1100px) 25vw, (min-width: 700px) 33vw, 50vw"
+             width="<%= img.width %>" height="<%= img.height %>" alt="<%= p.name %>"
+             loading="<%= locals.eager ? 'eager' : 'lazy' %>" decoding="async">
+        <% if (img2) { %>
+        <img class="card-img card-img-alt" src="/uploads/<%= img2.file %>-sm.webp" width="<%= img2.width %>" height="<%= img2.height %>" alt="" loading="lazy" decoding="async">
+        <% } %>
+      <% } else { %>
+        <div class="card-placeholder"><%- icon('bag', { size: 40 }) %></div>
+      <% } %>
+      <div class="badges">
+        <% if (p.sold_out) { %>
+          <span class="badge badge-dark">Hết hàng</span>
+        <% } else if (p.kind === 'order') { %>
+          <span class="badge badge-order"><%- icon('clock', { size: 14 }) %>Order</span>
+        <% } else { %>
+          <span class="badge badge-stock"><%- icon('check', { size: 14 }) %>Có sẵn</span>
+        <% } %>
+        <% if (discount > 0) { %><span class="badge badge-sale">-<%= discount %>%</span><% } %>
+      </div>
+    </div>
+    <div class="card-body">
+      <% if (p.category) { %><p class="card-cat"><%= p.category %></p><% } %>
+      <h3 class="card-title"><%= p.name %></h3>
+      <p class="card-price">
+        <span class="price"><%= formatPrice(p.price) %></span>
+        <% if (p.compare_price) { %><s class="price-old"><span class="sr-only">Giá gốc </span><%= formatPrice(p.compare_price) %></s><% } %>
+      </p>
+      <% if (p.kind === 'order' && !p.sold_out && p.lead_time) { %>
+        <p class="card-note"><%- icon('clock', { size: 14 }) %> Chờ hàng <%= p.lead_time %></p>
+      <% } %>
+    </div>
+  </a>
+</li>

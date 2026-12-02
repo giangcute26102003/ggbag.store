@@ -1,0 +1,114 @@
+<%- include('../partials/shop-head', { description: settings.tagline }) %>
+<main id="main">
+  <section class="hero<%= theme.banner ? ' hero-has-img' : '' %>" aria-labelledby="hero-title" data-effect="<%= theme.effect %>">
+    <% if (theme.banner) { %>
+      <img class="hero-img" src="/uploads/<%= theme.banner %>.webp"
+           srcset="/uploads/<%= theme.banner %>-sm.webp 960w, /uploads/<%= theme.banner %>.webp 2400w"
+           sizes="100vw" alt="" fetchpriority="high" decoding="async">
+    <% } %>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-fx" aria-hidden="true" data-fx></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow"><%= settings.shop_name %></p>
+      <h1 id="hero-title" class="hero-title"><%= theme.title || settings.shop_name %></h1>
+      <% if (theme.subtitle) { %><p class="hero-sub"><%= theme.subtitle %></p><% } %>
+      <% if (theme.countdown && theme.end_at && Date.parse(theme.end_at) > Date.now()) { %>
+        <div class="countdown" data-countdown="<%= theme.end_at %>" role="timer" aria-label="Thời gian ưu đãi còn lại">
+          <div><span data-cd="d">--</span><small>ngày</small></div>
+          <div><span data-cd="h">--</span><small>giờ</small></div>
+          <div><span data-cd="m">--</span><small>phút</small></div>
+          <div><span data-cd="s">--</span><small>giây</small></div>
+        </div>
+      <% } %>
+      <% if (theme.cta_label) { %>
+        <a class="btn btn-accent btn-lg hero-cta" href="<%= theme.cta_link || '#san-pham' %>"><%= theme.cta_label %> <%- icon('arrowRight', { size: 18 }) %></a>
+      <% } %>
+    </div>
+  </section>
+
+  <section id="san-pham" class="section container" aria-labelledby="catalog-title">
+    <div class="section-head">
+      <div>
+        <h2 id="catalog-title" class="section-title">Bộ sưu tập</h2>
+        <p class="muted"><span data-count><%= products.length %></span> mẫu<%= filtered ? ' phù hợp' : '' %></p>
+      </div>
+      <form class="search" role="search" action="/#san-pham" method="get">
+        <% if (filters.kindParam) { %><input type="hidden" name="loai" value="<%= filters.kindParam %>"><% } %>
+        <% if (filters.category) { %><input type="hidden" name="dm" value="<%= filters.category %>"><% } %>
+        <label class="sr-only" for="q">Tìm theo tên hoặc mã</label>
+        <%- icon('search', { size: 18 }) %>
+        <input id="q" name="q" type="search" value="<%= filters.q %>" placeholder="Tìm tên hoặc mã (TX001)…" autocomplete="off" enterkeyhint="search">
+      </form>
+    </div>
+
+    <%
+      const qs = (o) => { const u = new URLSearchParams(); if (o.loai) u.set('loai', o.loai); if (o.dm) u.set('dm', o.dm); if (filters.q) u.set('q', filters.q); const s = u.toString(); return (s ? '/?' + s : '/') + '#san-pham'; };
+    %>
+    <nav class="filters" aria-label="Lọc sản phẩm">
+      <div class="seg" role="list">
+        <a role="listitem" class="seg-item" href="<%= qs({ dm: filters.category }) %>" <%- !filters.kindParam ? 'aria-current="true"' : '' %>>Tất cả</a>
+        <a role="listitem" class="seg-item" href="<%= qs({ loai: 'co-san', dm: filters.category }) %>" <%- filters.kindParam === 'co-san' ? 'aria-current="true"' : '' %>><%- icon('truck', { size: 16 }) %>Có sẵn</a>
+        <a role="listitem" class="seg-item" href="<%= qs({ loai: 'order', dm: filters.category }) %>" <%- filters.kindParam === 'order' ? 'aria-current="true"' : '' %>><%- icon('clock', { size: 16 }) %>Order</a>
+      </div>
+      <% if (categories.length > 1) { %>
+      <div class="chips" role="list">
+        <a role="listitem" class="chip" href="<%= qs({ loai: filters.kindParam }) %>" <%- !filters.category ? 'aria-current="true"' : '' %>>Mọi kiểu dáng</a>
+        <% categories.forEach(function (c) { %>
+          <a role="listitem" class="chip" href="<%= qs({ loai: filters.kindParam, dm: c.category }) %>" <%- filters.category === c.category ? 'aria-current="true"' : '' %>><%= c.category %></a>
+        <% }) %>
+      </div>
+      <% } %>
+    </nav>
+
+    <% if (products.length) { %>
+      <ul class="grid" role="list">
+        <% products.forEach(function (p, i) { %>
+          <%- include('../partials/product-card', { p, eager: i < 4 }) %>
+        <% }) %>
+      </ul>
+    <% } else { %>
+      <div class="empty">
+        <%- icon('bag', { size: 40 }) %>
+        <p class="empty-title"><%= filtered ? 'Không có mẫu nào khớp bộ lọc.' : 'Bộ sưu tập đang được cập nhật.' %></p>
+        <p class="muted"><%= filtered ? 'Thử bỏ bớt bộ lọc, hoặc nhắn tin để shop tìm mẫu giúp bạn.' : 'Nhắn tin cho shop để xem mẫu mới nhất.' %></p>
+        <% if (filtered) { %><a class="btn btn-ghost" href="/#san-pham">Xem tất cả</a><% } %>
+      </div>
+    <% } %>
+  </section>
+
+  <section class="section how" aria-labelledby="how-title">
+    <div class="container">
+      <h2 id="how-title" class="section-title center">Mua hàng thật đơn giản</h2>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Chọn mẫu</h3>
+          <p class="muted">Xem ảnh thật, giá và tình trạng: <strong>có sẵn</strong> giao ngay hoặc <strong>order</strong> theo yêu cầu.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <h3>Nhắn tin cho shop</h3>
+          <p class="muted">Bấm nút Facebook, Instagram hoặc TikTok ngay trên trang sản phẩm để được tư vấn và chốt đơn.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <h3>Nhận túi</h3>
+          <p class="muted">Hàng có sẵn giao trong 1–3 ngày. Hàng order sẽ có thời gian chờ ghi rõ ở từng mẫu.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section container about reveal" aria-labelledby="about-title">
+    <h2 id="about-title" class="section-title">Về <%= settings.shop_name %></h2>
+    <% settings.about.split('\n').filter(Boolean).forEach(function (para) { %><p class="lead"><%= para %></p><% }) %>
+    <% if (channels.length) { %>
+      <div class="contact-row">
+        <% channels.forEach(function (c, i) { %>
+          <a class="btn <%= i === 0 ? 'btn-accent' : 'btn-ghost' %>" href="<%= c.url %>" target="_blank" rel="noopener noreferrer"><%- icon(c.icon, { size: 18 }) %><%= c.label %></a>
+        <% }) %>
+      </div>
+    <% } %>
+  </section>
+</main>
+<%- include('../partials/shop-foot') %>

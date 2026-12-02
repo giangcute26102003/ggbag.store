@@ -1,0 +1,177 @@
+<%
+  const v = values || {};
+  const isEdit = !!theme;
+  const isDefault = isEdit && theme.is_default;
+  const on = (x) => (x === 1 || x === '1' || x === 'on' || x === true) ? 'checked' : '';
+  const err = (k) => errors[k] ? `aria-invalid="true" aria-describedby="${k}-error"` : '';
+%>
+<%- include('../partials/admin-head', { pageTitle: isEdit ? 'Sửa theme' : 'Tạo theme' }) %>
+<main id="main" class="page">
+  <a class="back" href="/admin/themes"><%- icon('chevronLeft', { size: 18 }) %>Danh sách theme</a>
+  <div class="page-head">
+    <h1><%= isEdit ? v.name : 'Tạo theme mới' %></h1>
+  </div>
+
+  <% if (!isEdit) { %>
+  <nav class="preset-pick" aria-label="Bắt đầu từ mẫu có sẵn">
+    <span class="muted small">Bắt đầu từ mẫu:</span>
+    <% Object.values(presets).forEach(function (p) { %>
+      <a class="chip<%= v.preset === p.key ? ' is-on' : '' %>" href="/admin/themes/new?preset=<%= p.key %>" <%- v.preset === p.key ? 'aria-current="true"' : '' %>><%= p.name %></a>
+    <% }) %>
+  </nav>
+  <% } %>
+
+  <%- include('../partials/error-summary', { errors }) %>
+
+  <div class="theme-editor">
+    <form id="theme-form" method="post" action="<%= isEdit ? '/admin/themes/' + theme.id : '/admin/themes' %>" enctype="multipart/form-data" data-submit-shortcut data-dirty-guard data-theme-form novalidate>
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <input type="hidden" name="preset" value="<%= v.preset || 'custom' %>">
+
+      <section class="card form-section">
+        <h2 class="h3">Banner</h2>
+        <div class="field">
+          <label for="f-name">Tên theme (chỉ admin thấy) <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" maxlength="60" required value="<%= v.name || '' %>" <%- err('name') %>>
+          <%- include('../partials/field-error', { name: 'name' }) %>
+        </div>
+        <div class="field">
+          <label for="f-title">Tiêu đề lớn</label>
+          <input id="f-title" name="title" type="text" maxlength="80" value="<%= v.title || '' %>" data-preview="title">
+        </div>
+        <div class="field">
+          <label for="f-subtitle">Dòng mô tả</label>
+          <input id="f-subtitle" name="subtitle" type="text" maxlength="160" value="<%= v.subtitle || '' %>" data-preview="subtitle">
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="f-cta_label">Chữ trên nút</label>
+            <input id="f-cta_label" name="cta_label" type="text" maxlength="40" value="<%= v.cta_label || '' %>" data-preview="cta">
+          </div>
+          <div class="field">
+            <label for="f-cta_link">Nút dẫn tới</label>
+            <input id="f-cta_link" name="cta_link" type="text" maxlength="300" value="<%= v.cta_link || '' %>" placeholder="#san-pham" aria-describedby="cta-help<%= errors.cta_link ? ' cta_link-error' : '' %>" <%- errors.cta_link ? 'aria-invalid="true"' : '' %>>
+            <p class="help" id="cta-help">#san-pham, /?loai=order hoặc link https</p>
+            <%- include('../partials/field-error', { name: 'cta_link' }) %>
+          </div>
+        </div>
+        <div class="field" id="f-media">
+          <label for="f-banner">Ảnh banner</label>
+          <% if (v.banner) { %>
+            <div class="media-current">
+              <img src="/uploads/<%= v.banner %>-sm.webp" alt="Banner hiện tại" width="240">
+              <label class="check"><input type="checkbox" name="remove_banner"><span>Xoá ảnh banner</span></label>
+            </div>
+          <% } %>
+          <input id="f-banner" name="banner" type="file" accept="image/jpeg,image/png,image/webp,image/avif" data-banner-input>
+          <p class="help">Ảnh ngang, nên ≥ 2000px. Không có ảnh thì dùng nền màu chuyển sắc.</p>
+          <%- include('../partials/field-error', { name: 'media' }) %>
+        </div>
+      </section>
+
+      <section class="card form-section">
+        <h2 class="h3">Màu & hiệu ứng</h2>
+        <div class="grid-2">
+          <div class="field" id="f-accent">
+            <label for="accent-picker">Màu chính (nút, điểm nhấn)</label>
+            <div class="color-field">
+              <input id="accent-picker" type="color" value="<%= /^#[0-9a-fA-F]{6}$/.test(v.accent || '') ? v.accent : '#8A5A12' %>" data-color-sync="accent" aria-label="Chọn màu chính">
+              <input name="accent" type="text" maxlength="7" value="<%= v.accent || '' %>" pattern="#[0-9a-fA-F]{6}" data-color-text="accent" data-preview="accent" aria-label="Mã màu chính" <%- err('accent') %>>
+            </div>
+            <%- include('../partials/field-error', { name: 'accent' }) %>
+          </div>
+          <div class="field" id="f-accent2">
+            <label for="accent2-picker">Màu phụ (nền banner)</label>
+            <div class="color-field">
+              <input id="accent2-picker" type="color" value="<%= /^#[0-9a-fA-F]{6}$/.test(v.accent2 || '') ? v.accent2 : '#1C1917' %>" data-color-sync="accent2" aria-label="Chọn màu phụ">
+              <input name="accent2" type="text" maxlength="7" value="<%= v.accent2 || '' %>" pattern="#[0-9a-fA-F]{6}" data-color-text="accent2" data-preview="accent2" aria-label="Mã màu phụ" <%- err('accent2') %>>
+            </div>
+            <%- include('../partials/field-error', { name: 'accent2' }) %>
+          </div>
+        </div>
+        <p class="help">Chữ trên nút tự chuyển trắng/đen để luôn dễ đọc.</p>
+        <div class="field">
+          <label for="f-effect">Hiệu ứng trên banner</label>
+          <select id="f-effect" name="effect" data-preview="effect">
+            <% Object.entries(effects).forEach(function ([k, label]) { %>
+              <option value="<%= k %>" <%- v.effect === k ? 'selected' : '' %>><%= label %></option>
+            <% }) %>
+          </select>
+          <p class="help">Tự tắt với khách bật chế độ giảm chuyển động.</p>
+        </div>
+        <label class="check"><input type="checkbox" name="countdown" <%- on(v.countdown) %>><span><strong>Đồng hồ đếm ngược</strong> tới ngày kết thúc (hợp với Black Friday, sale)</span></label>
+      </section>
+
+      <section class="card form-section">
+        <h2 class="h3">Nhạc nền</h2>
+        <% if (v.music) { %>
+          <div class="media-current">
+            <audio controls preload="none" src="/uploads/<%= v.music %>.mp3"></audio>
+            <label class="check"><input type="checkbox" name="remove_music"><span>Xoá nhạc</span></label>
+          </div>
+        <% } %>
+        <div class="field">
+          <label for="f-music"><%= v.music ? 'Thay nhạc khác' : 'Tải nhạc (MP3)' %></label>
+          <input id="f-music" name="music" type="file" accept="audio/mpeg,.mp3">
+          <p class="help">MP3 tối đa 10MB. Nhạc <strong>mặc định tắt</strong> — khách bấm nút loa ở góc màn hình để nghe.</p>
+        </div>
+      </section>
+
+      <section class="card form-section">
+        <h2 class="h3">Lịch hiển thị</h2>
+        <% if (isDefault) { %>
+          <p class="muted">Đây là theme mặc định — tự hiển thị khi không có theme nào khác trong lịch.</p>
+        <% } else { %>
+          <label class="check"><input type="checkbox" name="enabled" <%- on(v.enabled) %>><span><strong>Bật lịch tự động</strong></span></label>
+          <div class="grid-2">
+            <div class="field" id="f-start_at">
+              <label for="start_at">Bắt đầu</label>
+              <input id="start_at" name="start_at" type="datetime-local" value="<%= v.start_at || '' %>" <%- err('start_at') %>>
+              <%- include('../partials/field-error', { name: 'start_at' }) %>
+            </div>
+            <div class="field" id="f-end_at">
+              <label for="end_at">Kết thúc</label>
+              <input id="end_at" name="end_at" type="datetime-local" value="<%= v.end_at || '' %>" <%- err('end_at') %>>
+              <%- include('../partials/field-error', { name: 'end_at' }) %>
+            </div>
+          </div>
+          <p class="help">Giờ Việt Nam. Để trống “Bắt đầu” = bắt đầu ngay; để trống “Kết thúc” = không giới hạn.</p>
+        <% } %>
+      </section>
+
+      <div class="form-actions sticky-actions">
+        <button class="btn btn-primary" type="submit" data-loading-text="Đang lưu…"><%- icon('check', { size: 18 }) %>Lưu theme</button>
+      </div>
+    </form>
+
+    <aside class="theme-live" aria-label="Xem trước banner">
+      <div class="theme-live-inner">
+        <p class="muted small">Xem trước</p>
+        <div class="live-hero" data-live-hero>
+          <% if (v.banner) { %><img src="/uploads/<%= v.banner %>-sm.webp" alt="" data-live-img><% } else { %><img alt="" data-live-img hidden><% } %>
+          <div class="live-scrim"></div>
+          <div class="live-text">
+            <strong data-live="title"><%= v.title || 'Tiêu đề' %></strong>
+            <span data-live="subtitle"><%= v.subtitle || '' %></span>
+            <span class="live-btn" data-live="cta"><%= v.cta_label || 'Nút bấm' %></span>
+          </div>
+        </div>
+        <% if (isEdit) { %><a class="btn btn-ghost btn-sm btn-block" href="/?preview_theme=<%= theme.id %>" target="_blank" rel="noopener"><%- icon('eye', { size: 16 }) %>Xem trên web thật</a><% } %>
+      </div>
+    </aside>
+  </div>
+
+  <% if (isEdit && !isDefault) { %>
+  <section class="danger-zone card">
+    <div>
+      <h2 class="h3">Xoá theme</h2>
+      <p class="muted small">Xoá theme cùng ảnh banner và nhạc.</p>
+    </div>
+    <form method="post" action="/admin/themes/<%= theme.id %>/delete" data-confirm="Xoá theme “<%= v.name %>”?">
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <button class="btn btn-danger" type="submit"><%- icon('trash', { size: 18 }) %>Xoá theme</button>
+    </form>
+  </section>
+  <% } %>
+</main>
+<%- include('../partials/admin-foot') %>

@@ -1,0 +1,26 @@
+{
+  "name": "handbag-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web catalogue túi xách: theme theo dịp, admin thêm nhanh, nút nhắn FB/IG/TikTok.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "set-password": "node --env-file-if-exists=.env scripts/set-password.js",
+    "seed:demo": "node --env-file-if-exists=.env scripts/seed-demo.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.35.6"
+  }
+}

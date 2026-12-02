@@ -1,0 +1,123 @@
+<%
+  const imgs = product.images;
+  const discount = product.compare_price ? Math.round((1 - product.price / product.compare_price) * 100) : 0;
+  const desc = product.description || '';
+  const ogImage = imgs[0] ? `${siteUrl}/uploads/${imgs[0].file}.webp` : '';
+%>
+<%- include('../partials/shop-head', { description: `${product.name} — ${formatPrice(product.price)}. ${product.kind === 'order' ? 'Hàng order' : 'Hàng có sẵn'}.`, ogType: 'product', ogImage, canonical }) %>
+<main id="main" class="container product-page">
+  <nav class="crumbs" aria-label="Đường dẫn">
+    <a href="/#san-pham"><%- icon('chevronLeft', { size: 16 }) %>Bộ sưu tập</a>
+    <% if (product.category) { %><span aria-hidden="true">/</span><a href="/?dm=<%= encodeURIComponent(product.category) %>#san-pham"><%= product.category %></a><% } %>
+  </nav>
+
+  <div class="product-layout">
+    <section class="gallery" aria-label="Ảnh sản phẩm" data-gallery>
+      <div class="gallery-main">
+        <% if (imgs.length) { %>
+          <ul class="gallery-track" data-track tabindex="0" aria-label="Ảnh <%= product.name %>, vuốt hoặc dùng phím mũi tên để xem">
+            <% imgs.forEach(function (img, i) { %>
+              <li class="gallery-slide" id="anh-<%= i + 1 %>">
+                <img src="/uploads/<%= img.file %>.webp"
+                     srcset="/uploads/<%= img.file %>-sm.webp 640w, /uploads/<%= img.file %>.webp 1600w"
+                     sizes="(min-width: 900px) 55vw, 100vw"
+                     width="<%= img.width %>" height="<%= img.height %>"
+                     alt="<%= product.name %> — ảnh <%= i + 1 %>/<%= imgs.length %>"
+                     <%- i === 0 ? 'fetchpriority="high" data-vt-main' : 'loading="lazy"' %> decoding="async">
+              </li>
+            <% }) %>
+          </ul>
+          <% if (imgs.length > 1) { %>
+            <button class="gallery-nav prev icon-btn" type="button" data-prev aria-label="Ảnh trước"><%- icon('chevronLeft') %></button>
+            <button class="gallery-nav next icon-btn" type="button" data-next aria-label="Ảnh tiếp theo"><%- icon('chevronRight') %></button>
+            <p class="gallery-count" aria-live="polite"><span data-current>1</span>/<%= imgs.length %></p>
+          <% } %>
+        <% } else { %>
+          <div class="card-placeholder tall"><%- icon('bag', { size: 56 }) %></div>
+        <% } %>
+      </div>
+      <% if (imgs.length > 1) { %>
+        <ol class="thumbs" aria-label="Chọn ảnh">
+          <% imgs.forEach(function (img, i) { %>
+            <li><button type="button" class="thumb" data-thumb="<%= i %>" aria-label="Xem ảnh <%= i + 1 %>" <%- i === 0 ? 'aria-current="true"' : '' %>>
+              <img src="/uploads/<%= img.file %>-sm.webp" alt="" width="<%= img.width %>" height="<%= img.height %>" loading="lazy" decoding="async">
+            </button></li>
+          <% }) %>
+        </ol>
+      <% } %>
+    </section>
+
+    <section class="info" aria-labelledby="p-title">
+      <p class="info-meta">
+        <% if (product.sold_out) { %>
+          <span class="badge badge-dark">Hết hàng</span>
+        <% } else if (product.kind === 'order') { %>
+          <span class="badge badge-order"><%- icon('clock', { size: 14 }) %>Hàng order</span>
+        <% } else { %>
+          <span class="badge badge-stock"><%- icon('check', { size: 14 }) %>Có sẵn</span>
+        <% } %>
+        <span class="muted small">Mã <%= product.code %></span>
+      </p>
+      <h1 id="p-title" class="info-title"><%= product.name %></h1>
+      <p class="info-price">
+        <span class="price"><%= formatPrice(product.price) %></span>
+        <% if (product.compare_price) { %>
+          <s class="price-old"><span class="sr-only">Giá gốc </span><%= formatPrice(product.compare_price) %></s>
+          <span class="badge badge-sale">-<%= discount %>%</span>
+        <% } %>
+      </p>
+
+      <div class="kind-box <%= product.kind === 'order' ? 'is-order' : 'is-stock' %>">
+        <% if (product.sold_out) { %>
+          <p><strong>Mẫu này tạm hết.</strong> Nhắn tin để shop báo khi có hàng lại hoặc gợi ý mẫu tương tự.</p>
+        <% } else if (product.kind === 'order') { %>
+          <p class="kind-row"><%- icon('clock', { size: 18 }) %><span><strong>Hàng order</strong> — thời gian chờ <strong><%= product.lead_time %></strong></span></p>
+          <% if (product.deposit_note) { %><p class="kind-row"><%- icon('alert', { size: 18 }) %><span><%= product.deposit_note %></span></p><% } %>
+        <% } else { %>
+          <p class="kind-row"><%- icon('truck', { size: 18 }) %><span><strong>Có sẵn tại shop</strong> — giao ngay sau khi chốt đơn</span></p>
+        <% } %>
+      </div>
+
+      <% if (buyChannels.length) { %>
+      <div class="buy" id="mua">
+        <h2 class="buy-title">Nhắn tin để <%= product.sold_out ? 'hỏi hàng' : 'đặt mua' %></h2>
+        <div class="buy-buttons">
+          <% buyChannels.forEach(function (c, i) { %>
+            <a class="btn btn-lg <%= i === 0 ? 'btn-accent' : 'btn-ghost' %>" href="<%= c.url %>" target="_blank" rel="noopener noreferrer">
+              <%- icon(c.icon, { size: 20 }) %><span><%= c.label %></span><span class="sr-only"> (mở tab mới)</span>
+            </a>
+          <% }) %>
+        </div>
+        <p class="muted small">Gửi mã <strong><%= product.code %></strong> để shop tư vấn nhanh hơn.<% if (settings.contact_note) { %> <%= settings.contact_note %>.<% } %></p>
+      </div>
+      <% } %>
+
+      <% if (desc) { %>
+        <div class="desc">
+          <h2 class="desc-title">Mô tả</h2>
+          <% desc.split(/\n{2,}/).forEach(function (para) { %>
+            <p><% para.split('\n').forEach(function (line, j) { %><% if (j) { %><br><% } %><%= line %><% }) %></p>
+          <% }) %>
+        </div>
+      <% } %>
+    </section>
+  </div>
+
+  <% if (related.length) { %>
+  <section class="section" aria-labelledby="related-title">
+    <h2 id="related-title" class="section-title">Có thể bạn cũng thích</h2>
+    <ul class="grid" role="list">
+      <% related.forEach(function (p) { %><%- include('../partials/product-card', { p }) %><% }) %>
+    </ul>
+  </section>
+  <% } %>
+</main>
+
+<% if (buyChannels.length) { %>
+<div class="sticky-buy" data-sticky-buy>
+  <div class="sticky-price"><span class="price"><%= formatPrice(product.price) %></span></div>
+  <a class="btn btn-accent" href="<%= buyChannels[0].url %>" target="_blank" rel="noopener noreferrer"><%- icon('message', { size: 18 }) %>Nhắn <%= buyChannels[0].label %></a>
+  <a class="icon-btn" href="#mua" aria-label="Các kênh nhắn tin khác"><%- icon('chevronUp') %></a>
+</div>
+<% } %>
+<%- include('../partials/shop-foot') %>

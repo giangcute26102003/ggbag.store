@@ -1,0 +1,74 @@
+<%
+  const css = themes.map((t) => `.tp-${t.id}{${previewCss[t.id]}}`).join('');
+  const now = Date.now();
+  const statusOf = (t) => {
+    if (active && t.id === active.id) return { cls: 'live', text: reason === 'forced' ? 'Đang hiển thị (áp dụng tay)' : reason === 'scheduled' ? 'Đang hiển thị (theo lịch)' : 'Đang hiển thị (mặc định)' };
+    if (t.is_default) return { cls: 'muted', text: 'Theme mặc định' };
+    if (!t.enabled) return { cls: 'muted', text: 'Đã tắt lịch' };
+    if (t.end_at && Date.parse(t.end_at) <= now) return { cls: 'muted', text: 'Đã kết thúc' };
+    if (t.start_at && Date.parse(t.start_at) > now) return { cls: 'soon', text: 'Sắp diễn ra' };
+    return { cls: 'soon', text: 'Trong lịch' };
+  };
+%>
+<%- include('../partials/admin-head', { pageTitle: 'Theme theo dịp', extraStyle: css }) %>
+<main id="main" class="page">
+  <div class="page-head">
+    <div>
+      <h1>Theme theo dịp</h1>
+      <p class="muted">Banner, màu nhấn, hiệu ứng và nhạc nền thay đổi theo lịch.</p>
+    </div>
+    <a class="btn btn-primary" href="/admin/themes/new"><%- icon('plus', { size: 18 }) %>Tạo theme</a>
+  </div>
+
+  <div class="notice <%= reason === 'forced' ? 'notice-warn' : 'notice-info' %>">
+    <%- icon(reason === 'forced' ? 'alert' : 'calendar', { size: 18 }) %>
+    <div class="notice-body">
+      <% if (reason === 'forced') { %>
+        <p><strong>Đang áp dụng tay:</strong> “<%= active.name %>”. Lịch tự động đang tạm dừng.</p>
+      <% } else { %>
+        <p><strong>Đang chạy theo lịch.</strong> Hiện hiển thị: “<%= active ? active.name : '—' %>”. Hết lịch sẽ tự về theme mặc định.</p>
+      <% } %>
+    </div>
+    <% if (reason === 'forced') { %>
+      <form method="post" action="/admin/themes-schedule">
+        <input type="hidden" name="_csrf" value="<%= csrf %>">
+        <button class="btn btn-ghost btn-sm" type="submit"><%- icon('calendar', { size: 16 }) %>Về chế độ theo lịch</button>
+      </form>
+    <% } %>
+  </div>
+
+  <ul class="theme-grid" role="list">
+    <% themes.forEach(function (t) { const st = statusOf(t); %>
+    <li class="card theme-card tp-<%= t.id %>">
+      <div class="theme-preview<%= t.banner ? ' has-img' : '' %>">
+        <% if (t.banner) { %><img src="/uploads/<%= t.banner %>-sm.webp" alt="" loading="lazy"><% } %>
+        <div class="theme-preview-text">
+          <strong><%= t.title || t.name %></strong>
+          <% if (t.cta_label) { %><span class="theme-preview-btn"><%= t.cta_label %></span><% } %>
+        </div>
+      </div>
+      <div class="theme-body">
+        <div class="theme-title-row">
+          <h2 class="h3"><%= t.name %></h2>
+          <span class="status status-<%= st.cls %>"><%= st.text %></span>
+        </div>
+        <p class="muted small theme-meta">
+          <% if (t.start_at || t.end_at) { %><%- icon('calendar', { size: 14 }) %> <%= t.start_at ? formatDate(t.start_at) : '…' %> → <%= t.end_at ? formatDate(t.end_at) : '…' %><br><% } %>
+          Hiệu ứng: <%= effects[t.effect] || 'Không' %><% if (t.music) { %> · <%- icon('music', { size: 14 }) %> Có nhạc<% } %><% if (t.countdown) { %> · Đếm ngược<% } %>
+        </p>
+        <div class="theme-actions">
+          <a class="btn btn-ghost btn-sm" href="/admin/themes/<%= t.id %>"><%- icon('pencil', { size: 16 }) %>Sửa</a>
+          <a class="btn btn-ghost btn-sm" href="/?preview_theme=<%= t.id %>" target="_blank" rel="noopener"><%- icon('eye', { size: 16 }) %>Xem trước</a>
+          <% if (!(active && active.id === t.id && reason === 'forced')) { %>
+          <form method="post" action="/admin/themes/<%= t.id %>/apply">
+            <input type="hidden" name="_csrf" value="<%= csrf %>">
+            <button class="btn btn-ghost btn-sm" type="submit"><%- icon('zap', { size: 16 }) %>Áp dụng ngay</button>
+          </form>
+          <% } %>
+        </div>
+      </div>
+    </li>
+    <% }) %>
+  </ul>
+</main>
+<%- include('../partials/admin-foot') %>

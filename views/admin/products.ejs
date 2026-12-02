@@ -1,0 +1,141 @@
+<%- include('../partials/admin-head', { pageTitle: 'Sản phẩm' }) %>
+<%
+  const v = values || {};
+  const quickKind = v.kind === 'order' ? 'order' : 'instock';
+  const hasQuickErrors = Object.keys(errors).length > 0;
+%>
+<main id="main" class="page">
+  <div class="page-head">
+    <div>
+      <h1>Sản phẩm</h1>
+      <p class="muted"><%= stats.total || 0 %> mẫu · <%= stats.instock || 0 %> có sẵn · <%= stats.ord || 0 %> order<% if (stats.hidden) { %> · <%= stats.hidden %> đang ẩn<% } %></p>
+    </div>
+    <a class="btn btn-ghost" href="/admin/products/new"><%- icon('plus', { size: 18 }) %>Form đầy đủ</a>
+  </div>
+
+  <!-- QUICK ADD -->
+  <section class="card quick" id="quick-add" aria-labelledby="quick-title">
+    <div class="quick-head">
+      <h2 id="quick-title"><%- icon('zap', { size: 18 }) %> Thêm nhanh</h2>
+      <p class="muted small">Kéo thả, dán (Ctrl+V) hoặc chọn ảnh · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> để lưu</p>
+    </div>
+    <% if (hasQuickErrors) { %><%- include('../partials/error-summary', { errors }) %><% } %>
+    <form method="post" action="/admin/products" enctype="multipart/form-data" class="quick-form" data-quick-form data-submit-shortcut novalidate>
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <input type="hidden" name="mode" value="quick">
+      <div class="dropzone" data-dropzone id="f-images">
+        <input id="q-images" class="dz-input" type="file" name="images" accept="image/jpeg,image/png,image/webp,image/avif,image/gif" multiple data-dz-input>
+        <label for="q-images" class="dz-label">
+          <%- icon('upload', { size: 26 }) %>
+          <span><strong>Chọn ảnh</strong> hoặc kéo thả vào đây</span>
+          <small class="muted">Tối đa 10 ảnh · ảnh đầu tiên là ảnh bìa</small>
+        </label>
+        <ul class="dz-previews" data-dz-previews aria-label="Ảnh đã chọn"></ul>
+      </div>
+      <%- include('../partials/field-error', { name: 'images' }) %>
+
+      <div class="quick-fields">
+        <div class="field span-2">
+          <label for="f-name">Tên sản phẩm <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" maxlength="120" required value="<%= v.name || '' %>" placeholder="VD: Túi tote da mềm — Be"
+                 <%- errors.name ? 'aria-invalid="true" aria-describedby="name-error"' : '' %>>
+          <%- include('../partials/field-error', { name: 'name' }) %>
+        </div>
+        <div class="field">
+          <label for="f-price">Giá bán <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-price" name="price" type="text" inputmode="numeric" required value="<%= v.price || '' %>" placeholder="850k hoặc 850000" aria-describedby="price-help<%= errors.price ? ' price-error' : '' %>"
+                 <%- errors.price ? 'aria-invalid="true"' : '' %>>
+          <p class="help" id="price-help" data-price-preview>Gõ 850k, 1.2tr hoặc 850000</p>
+          <%- include('../partials/field-error', { name: 'price' }) %>
+        </div>
+        <div class="field">
+          <label for="f-category">Kiểu dáng</label>
+          <input id="f-category" name="category" type="text" maxlength="60" list="cat-list" value="<%= v.category || '' %>" placeholder="Tote, Đeo chéo…">
+          <datalist id="cat-list"><% categories.forEach(function (c) { %><option value="<%= c %>"><% }) %></datalist>
+        </div>
+        <fieldset class="field span-2" id="f-kind">
+          <legend>Loại hàng <span class="req" aria-hidden="true">*</span></legend>
+          <div class="seg-input" data-kind-switch>
+            <input type="radio" id="k-instock" name="kind" value="instock" <%- quickKind === 'instock' ? 'checked' : '' %>>
+            <label for="k-instock"><%- icon('truck', { size: 16 }) %>Có sẵn</label>
+            <input type="radio" id="k-order" name="kind" value="order" <%- quickKind === 'order' ? 'checked' : '' %>>
+            <label for="k-order"><%- icon('clock', { size: 16 }) %>Order</label>
+          </div>
+        </fieldset>
+        <div class="field span-2" data-order-only <%- quickKind === 'order' ? '' : 'hidden' %>>
+          <label for="f-lead_time">Thời gian chờ</label>
+          <input id="f-lead_time" name="lead_time" type="text" maxlength="60" value="<%= v.lead_time || '' %>" placeholder="7–14 ngày">
+        </div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-ghost" type="submit" name="after" value="new" data-loading-text="Đang lưu…"><%- icon('plus', { size: 18 }) %>Lưu & thêm tiếp</button>
+        <button class="btn btn-primary" type="submit" name="after" value="list" data-loading-text="Đang lưu…"><%- icon('check', { size: 18 }) %>Lưu sản phẩm</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- LIST -->
+  <section aria-labelledby="list-title" class="list-section">
+    <div class="list-toolbar">
+      <h2 id="list-title" class="h2">Danh sách</h2>
+      <form class="list-filters" method="get" action="/admin" role="search">
+        <label class="sr-only" for="lq">Tìm sản phẩm</label>
+        <input id="lq" name="q" type="search" value="<%= filters.q %>" placeholder="Tìm tên hoặc mã…">
+        <label class="sr-only" for="lk">Loại</label>
+        <select id="lk" name="kind" data-autosubmit>
+          <option value="">Tất cả loại</option>
+          <option value="instock" <%- filters.kind === 'instock' ? 'selected' : '' %>>Có sẵn</option>
+          <option value="order" <%- filters.kind === 'order' ? 'selected' : '' %>>Order</option>
+        </select>
+        <button class="btn btn-ghost btn-sm" type="submit"><%- icon('search', { size: 16 }) %><span class="sr-only">Tìm</span></button>
+      </form>
+    </div>
+
+    <% if (!products.length) { %>
+      <div class="empty card">
+        <%- icon('bag', { size: 36 }) %>
+        <p><strong><%= filters.q || filters.kind ? 'Không có sản phẩm khớp bộ lọc.' : 'Chưa có sản phẩm nào.' %></strong></p>
+        <p class="muted"><%= filters.q || filters.kind ? 'Thử bỏ bộ lọc.' : 'Dùng ô "Thêm nhanh" ở trên để đăng mẫu đầu tiên.' %></p>
+      </div>
+    <% } else { %>
+    <ul class="plist" role="list">
+      <% products.forEach(function (p) { const img = p.images[0]; %>
+      <li class="prow<%= p.published ? '' : ' is-hidden' %>" data-row="<%= p.id %>">
+        <a class="prow-thumb" href="/admin/products/<%= p.id %>" tabindex="-1" aria-hidden="true">
+          <% if (img) { %><img src="/uploads/<%= img.file %>-sm.webp" alt="" width="<%= img.width %>" height="<%= img.height %>" loading="lazy"><% } else { %><%- icon('image', { size: 22 }) %><% } %>
+        </a>
+        <div class="prow-main">
+          <a class="prow-name" href="/admin/products/<%= p.id %>"><%= p.name %></a>
+          <p class="prow-meta">
+            <span class="code"><%= p.code %></span>
+            <span class="price"><%= formatPrice(p.price) %></span>
+            <% if (p.kind === 'order') { %><span class="tag tag-order"><%- icon('clock', { size: 13 }) %>Order<%= p.lead_time ? ' · ' + p.lead_time : '' %></span><% } else { %><span class="tag tag-stock"><%- icon('truck', { size: 13 }) %>Có sẵn</span><% } %>
+            <% if (p.category) { %><span class="tag"><%= p.category %></span><% } %>
+            <% if (!p.published) { %><span class="tag tag-muted"><%- icon('eyeOff', { size: 13 }) %>Đang ẩn</span><% } %>
+          </p>
+        </div>
+        <div class="prow-toggles">
+          <form method="post" action="/admin/products/<%= p.id %>/toggle" data-toggle-form>
+            <input type="hidden" name="_csrf" value="<%= csrf %>">
+            <input type="hidden" name="field" value="published">
+            <input type="hidden" name="value" value="<%= p.published ? 0 : 1 %>">
+            <button type="submit" class="switch" role="switch" aria-checked="<%= p.published ? 'true' : 'false' %>" aria-label="Hiển thị <%= p.name %> trên web"><span class="switch-track"><span class="switch-thumb"></span></span><span class="switch-text">Hiển thị</span></button>
+          </form>
+          <form method="post" action="/admin/products/<%= p.id %>/toggle" data-toggle-form>
+            <input type="hidden" name="_csrf" value="<%= csrf %>">
+            <input type="hidden" name="field" value="sold_out">
+            <input type="hidden" name="value" value="<%= p.sold_out ? 0 : 1 %>">
+            <button type="submit" class="switch switch-warn" role="switch" aria-checked="<%= p.sold_out ? 'true' : 'false' %>" aria-label="Đánh dấu <%= p.name %> hết hàng"><span class="switch-track"><span class="switch-thumb"></span></span><span class="switch-text">Hết hàng</span></button>
+          </form>
+        </div>
+        <div class="prow-actions">
+          <% if (p.published) { %><a class="icon-btn" href="/san-pham/<%= p.slug %>" target="_blank" rel="noopener" aria-label="Xem <%= p.name %> trên web"><%- icon('external', { size: 18 }) %></a><% } %>
+          <a class="icon-btn" href="/admin/products/<%= p.id %>" aria-label="Sửa <%= p.name %>"><%- icon('pencil', { size: 18 }) %></a>
+        </div>
+      </li>
+      <% }) %>
+    </ul>
+    <% } %>
+  </section>
+</main>
+<%- include('../partials/admin-foot') %>

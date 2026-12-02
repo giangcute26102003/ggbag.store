@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title><%= title %></title>
+  <meta name="description" content="<%= locals.description || settings.tagline %>">
+  <meta name="theme-color" content="#FAFAF9">
+  <% if (locals.canonical) { %><link rel="canonical" href="<%= canonical %>"><% } %>
+  <meta property="og:type" content="<%= locals.ogType || 'website' %>">
+  <meta property="og:site_name" content="<%= settings.shop_name %>">
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= locals.description || settings.tagline %>">
+  <% if (locals.ogImage) { %><meta property="og:image" content="<%= ogImage %>"><% } %>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap&subset=vietnamese">
+  <link rel="stylesheet" href="/static/css/site.css?v=<%= assetV %>">
+  <style nonce="<%= nonce %>">:root{<%= themeCss %>}</style>
+  <script src="/static/js/site.js?v=<%= assetV %>" defer></script>
+</head>
+<body class="theme-<%= theme.preset %>">
+<a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+<% if (locals.previewing) { %><div class="preview-ribbon" role="status">Đang xem trước theme “<%= previewing %>” — chỉ admin thấy. <a href="/admin/themes">Quay lại quản trị</a></div><% } %>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="<%= settings.shop_name %> — Trang chủ">
+      <%- icon('bag', { size: 22 }) %><span><%= settings.shop_name %></span>
+    </a>
+    <nav class="main-nav" aria-label="Danh mục chính">
+      <a href="/#san-pham" <%- path === '/' && !locals.filters?.kindParam ? 'aria-current="page"' : '' %>>Bộ sưu tập</a>
+      <a href="/?loai=co-san#san-pham" <%- locals.filters?.kindParam === 'co-san' ? 'aria-current="page"' : '' %>>Có sẵn</a>
+      <a href="/?loai=order#san-pham" <%- locals.filters?.kindParam === 'order' ? 'aria-current="page"' : '' %>>Order</a>
+    </nav>
+    <% if (channels.length) { %>
+    <div class="header-social" aria-label="Kênh liên hệ">
+      <% channels.forEach(function (c) { %>
+        <a class="icon-btn" href="<%= c.url %>" target="_blank" rel="noopener noreferrer" aria-label="Nhắn tin qua <%= c.label %> (mở tab mới)"><%- icon(c.icon) %></a>
+      <% }) %>
+    </div>
+    <% } %>
+  </div>
+</header>
+<%# Everything inside [data-page] is swapped on in-site navigation; header, footer
+    and the music player stay mounted so background music keeps playing. %>
+<div id="page" data-page>

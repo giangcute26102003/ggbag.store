@@ -1,0 +1,144 @@
+<%
+  const v = values || {};
+  const isEdit = !!product;
+  const kind = v.kind === 'order' ? 'order' : 'instock';
+  const checked = (x) => (x === 1 || x === '1' || x === 'on' || x === true) ? 'checked' : '';
+  const err = (k) => errors[k] ? `aria-invalid="true" aria-describedby="${k}-error"` : '';
+%>
+<%- include('../partials/admin-head', { pageTitle: isEdit ? 'Sửa sản phẩm' : 'Thêm sản phẩm' }) %>
+<main id="main" class="page narrow">
+  <a class="back" href="/admin"><%- icon('chevronLeft', { size: 18 }) %>Danh sách sản phẩm</a>
+  <div class="page-head">
+    <div>
+      <h1><%= isEdit ? product.name : 'Thêm sản phẩm' %></h1>
+      <% if (isEdit) { %><p class="muted">Mã <strong><%= product.code %></strong> · Link: <a class="link" href="/san-pham/<%= product.slug %>" target="_blank" rel="noopener">/san-pham/<%= product.slug %></a> <button type="button" class="btn btn-ghost btn-xs" data-copy="<%= siteUrl %>/san-pham/<%= product.slug %>">Sao chép link</button></p><% } %>
+    </div>
+  </div>
+
+  <%- include('../partials/error-summary', { errors }) %>
+
+  <form method="post" action="<%= isEdit ? '/admin/products/' + product.id : '/admin/products' %>" enctype="multipart/form-data" data-submit-shortcut data-dirty-guard novalidate>
+    <input type="hidden" name="_csrf" value="<%= csrf %>">
+
+    <section class="card form-section">
+      <h2 class="h3">Ảnh sản phẩm</h2>
+      <% if (isEdit && product.images.length) { %>
+        <p class="help">Dùng mũi tên để sắp xếp. Ảnh đầu tiên là ảnh bìa.</p>
+        <ul class="img-manager" data-img-manager>
+          <% product.images.forEach(function (img, i) { %>
+          <li class="img-item" data-img-item>
+            <input type="hidden" name="image_order" value="<%= img.id %>">
+            <img src="/uploads/<%= img.file %>-sm.webp" alt="Ảnh <%= i + 1 %>" width="<%= img.width %>" height="<%= img.height %>">
+            <span class="img-cover-tag">Ảnh bìa</span>
+            <div class="img-tools">
+              <button type="button" class="icon-btn" data-move="-1" aria-label="Đưa ảnh <%= i + 1 %> lên trước"><%- icon('chevronLeft', { size: 16 }) %></button>
+              <button type="button" class="icon-btn" data-move="1" aria-label="Đưa ảnh <%= i + 1 %> ra sau"><%- icon('chevronRight', { size: 16 }) %></button>
+              <label class="img-remove"><input type="checkbox" name="remove_image" value="<%= img.id %>" data-remove-toggle><%- icon('trash', { size: 16 }) %><span>Xoá</span></label>
+            </div>
+          </li>
+          <% }) %>
+        </ul>
+      <% } %>
+      <div class="dropzone" data-dropzone id="f-images">
+        <input id="images" class="dz-input" type="file" name="images" accept="image/jpeg,image/png,image/webp,image/avif,image/gif" multiple data-dz-input>
+        <label for="images" class="dz-label">
+          <%- icon('upload', { size: 26 }) %>
+          <span><strong><%= isEdit ? 'Thêm ảnh' : 'Chọn ảnh' %></strong> hoặc kéo thả / dán vào đây</span>
+          <small class="muted">JPG, PNG, WebP · tối đa 8MB/ảnh, 10 ảnh/sản phẩm</small>
+        </label>
+        <ul class="dz-previews" data-dz-previews aria-label="Ảnh mới chọn"></ul>
+      </div>
+      <%- include('../partials/field-error', { name: 'images' }) %>
+    </section>
+
+    <section class="card form-section">
+      <h2 class="h3">Thông tin</h2>
+      <div class="grid-2">
+        <div class="field span-2">
+          <label for="f-name">Tên sản phẩm <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" maxlength="120" required value="<%= v.name || '' %>" <%- err('name') %>>
+          <%- include('../partials/field-error', { name: 'name' }) %>
+        </div>
+        <div class="field">
+          <label for="f-price">Giá bán <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-price" name="price" type="text" inputmode="numeric" required value="<%= v.price ?? '' %>" aria-describedby="price-help<%= errors.price ? ' price-error' : '' %>" <%- errors.price ? 'aria-invalid="true"' : '' %>>
+          <p class="help" id="price-help" data-price-preview>Gõ 850k, 1.2tr hoặc 850000</p>
+          <%- include('../partials/field-error', { name: 'price' }) %>
+        </div>
+        <div class="field">
+          <label for="f-compare_price">Giá gốc (nếu đang giảm giá)</label>
+          <input id="f-compare_price" name="compare_price" type="text" inputmode="numeric" value="<%= v.compare_price ?? '' %>" aria-describedby="compare-help<%= errors.compare_price ? ' compare_price-error' : '' %>" <%- errors.compare_price ? 'aria-invalid="true"' : '' %>>
+          <p class="help" id="compare-help">Hiển thị gạch ngang và nhãn % giảm.</p>
+          <%- include('../partials/field-error', { name: 'compare_price' }) %>
+        </div>
+        <div class="field span-2">
+          <label for="f-category">Kiểu dáng / danh mục</label>
+          <input id="f-category" name="category" type="text" maxlength="60" list="cat-list" value="<%= v.category || '' %>" placeholder="Tote, Đeo chéo, Clutch…">
+          <datalist id="cat-list"><% categories.forEach(function (c) { %><option value="<%= c %>"><% }) %></datalist>
+        </div>
+      </div>
+    </section>
+
+    <section class="card form-section">
+      <h2 class="h3">Loại hàng</h2>
+      <fieldset class="field" id="f-kind">
+        <legend class="sr-only">Loại hàng</legend>
+        <div class="seg-input" data-kind-switch>
+          <input type="radio" id="k-instock" name="kind" value="instock" <%- kind === 'instock' ? 'checked' : '' %>>
+          <label for="k-instock"><%- icon('truck', { size: 16 }) %>Có sẵn</label>
+          <input type="radio" id="k-order" name="kind" value="order" <%- kind === 'order' ? 'checked' : '' %>>
+          <label for="k-order"><%- icon('clock', { size: 16 }) %>Order</label>
+        </div>
+      </fieldset>
+      <div class="grid-2" data-order-only <%- kind === 'order' ? '' : 'hidden' %>>
+        <div class="field">
+          <label for="f-lead_time">Thời gian chờ</label>
+          <input id="f-lead_time" name="lead_time" type="text" maxlength="60" value="<%= v.lead_time || '' %>" placeholder="7–14 ngày">
+        </div>
+        <div class="field">
+          <label for="f-deposit_note">Ghi chú đặt cọc</label>
+          <input id="f-deposit_note" name="deposit_note" type="text" maxlength="160" value="<%= v.deposit_note || '' %>" placeholder="Cọc 30% khi đặt">
+        </div>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="sold_out" <%- checked(v.sold_out) %>>
+        <span><strong>Hết hàng</strong> — vẫn hiển thị, khách nhắn tin để hỏi hàng</span>
+      </label>
+    </section>
+
+    <section class="card form-section">
+      <h2 class="h3">Mô tả</h2>
+      <div class="field">
+        <label for="f-description">Chất liệu, kích thước, màu sắc…</label>
+        <textarea id="f-description" name="description" rows="7" maxlength="3000"><%= v.description || '' %></textarea>
+        <p class="help">Xuống dòng 2 lần để tách đoạn.</p>
+      </div>
+    </section>
+
+    <section class="card form-section">
+      <h2 class="h3">Hiển thị</h2>
+      <input type="hidden" name="has_published" value="1">
+      <label class="check"><input type="checkbox" name="published" value="on" <%- checked(v.has_published === '1' ? v.published : (v.published ?? 1)) %>><span><strong>Hiển thị trên web</strong></span></label>
+      <label class="check"><input type="checkbox" name="featured" <%- checked(v.featured) %>><span><strong>Nổi bật</strong> — ưu tiên đứng đầu danh sách</span></label>
+    </section>
+
+    <div class="form-actions sticky-actions">
+      <% if (!isEdit) { %><button class="btn btn-ghost" type="submit" name="after" value="new" data-loading-text="Đang lưu…">Lưu & thêm tiếp</button><% } %>
+      <button class="btn btn-primary" type="submit" data-loading-text="Đang lưu…"><%- icon('check', { size: 18 }) %><%= isEdit ? 'Lưu thay đổi' : 'Lưu sản phẩm' %></button>
+    </div>
+  </form>
+
+  <% if (isEdit) { %>
+  <section class="danger-zone card">
+    <div>
+      <h2 class="h3">Xoá sản phẩm</h2>
+      <p class="muted small">Xoá vĩnh viễn sản phẩm và toàn bộ ảnh. Nếu chỉ muốn tạm ẩn, hãy bỏ chọn "Hiển thị trên web".</p>
+    </div>
+    <form method="post" action="/admin/products/<%= product.id %>/delete" data-confirm="Xoá vĩnh viễn “<%= product.name %>”? Không thể hoàn tác.">
+      <input type="hidden" name="_csrf" value="<%= csrf %>">
+      <button class="btn btn-danger" type="submit"><%- icon('trash', { size: 18 }) %>Xoá sản phẩm</button>
+    </form>
+  </section>
+  <% } %>
+</main>
+<%- include('../partials/admin-foot') %>

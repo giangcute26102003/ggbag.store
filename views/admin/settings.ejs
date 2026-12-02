@@ -1,0 +1,62 @@
+<%
+  const v = values || {};
+  const err = (k) => errors[k] ? `aria-invalid="true" aria-describedby="${k}-help ${k}-error"` : `aria-describedby="${k}-help"`;
+%>
+<%- include('../partials/admin-head', { pageTitle: 'Cài đặt' }) %>
+<main id="main" class="page narrow">
+  <div class="page-head"><h1>Cài đặt</h1></div>
+  <%- include('../partials/error-summary', { errors }) %>
+  <form method="post" action="/admin/settings" data-submit-shortcut data-dirty-guard novalidate>
+    <input type="hidden" name="_csrf" value="<%= csrf %>">
+
+    <section class="card form-section">
+      <h2 class="h3">Nút nhắn tin mua hàng</h2>
+      <p class="muted small">Để trống kênh nào thì nút đó sẽ ẩn. Kênh đầu tiên có link sẽ là nút chính.</p>
+      <div class="field" id="f-facebook_url">
+        <label for="facebook_url"><%- icon('facebook', { size: 16 }) %> Facebook / Messenger</label>
+        <input id="facebook_url" name="facebook_url" type="url" inputmode="url" value="<%= v.facebook_url || '' %>" placeholder="https://m.me/tenpage" <%- err('facebook_url') %>>
+        <p class="help" id="facebook_url-help">Dùng <strong>m.me/tên-page</strong> để mở thẳng khung chat Messenger.</p>
+        <%- include('../partials/field-error', { name: 'facebook_url' }) %>
+      </div>
+      <div class="field" id="f-instagram_url">
+        <label for="instagram_url"><%- icon('instagram', { size: 16 }) %> Instagram</label>
+        <input id="instagram_url" name="instagram_url" type="url" inputmode="url" value="<%= v.instagram_url || '' %>" placeholder="https://ig.me/m/tenshop" <%- err('instagram_url') %>>
+        <p class="help" id="instagram_url-help">Dùng <strong>ig.me/m/tên-tài-khoản</strong> để mở thẳng hộp tin nhắn.</p>
+        <%- include('../partials/field-error', { name: 'instagram_url' }) %>
+      </div>
+      <div class="field" id="f-tiktok_url">
+        <label for="tiktok_url"><%- icon('tiktok', { size: 16 }) %> TikTok</label>
+        <input id="tiktok_url" name="tiktok_url" type="url" inputmode="url" value="<%= v.tiktok_url || '' %>" placeholder="https://www.tiktok.com/@tenshop" <%- err('tiktok_url') %>>
+        <p class="help" id="tiktok_url-help">Chỉ hiện dạng icon ở đầu và cuối trang, không có trong nút “Nhắn tin để đặt mua” (TikTok không mở thẳng được tin nhắn).</p>
+        <%- include('../partials/field-error', { name: 'tiktok_url' }) %>
+      </div>
+      <div class="field">
+        <label for="contact_note">Ghi chú dưới nút</label>
+        <input id="contact_note" name="contact_note" type="text" maxlength="100" value="<%= v.contact_note || '' %>" placeholder="Phản hồi trong 15 phút (8h–22h)">
+      </div>
+    </section>
+
+    <section class="card form-section">
+      <h2 class="h3">Thông tin shop</h2>
+      <div class="field" id="f-shop_name">
+        <label for="shop_name">Tên shop <span class="req" aria-hidden="true">*</span></label>
+        <input id="shop_name" name="shop_name" type="text" maxlength="60" required value="<%= v.shop_name || '' %>" <%- errors.shop_name ? 'aria-invalid="true" aria-describedby="shop_name-error"' : '' %>>
+        <%- include('../partials/field-error', { name: 'shop_name' }) %>
+      </div>
+      <div class="field">
+        <label for="tagline">Khẩu hiệu</label>
+        <input id="tagline" name="tagline" type="text" maxlength="120" value="<%= v.tagline || '' %>">
+      </div>
+      <div class="field">
+        <label for="about">Giới thiệu (cuối trang chủ)</label>
+        <textarea id="about" name="about" rows="4" maxlength="600"><%= v.about || '' %></textarea>
+      </div>
+    </section>
+
+    <div class="form-actions sticky-actions">
+      <a class="btn btn-ghost" href="/admin/password"><%- icon('key', { size: 18 }) %>Đổi mật khẩu</a>
+      <button class="btn btn-primary" type="submit" data-loading-text="Đang lưu…"><%- icon('check', { size: 18 }) %>Lưu cài đặt</button>
+    </div>
+  </form>
+</main>
+<%- include('../partials/admin-foot') %>

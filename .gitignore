@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Runtime data: SQLite database + uploaded images/music (back these up, don't commit)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Secrets (keep the example file)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Test / coverage output
+coverage/
+.nyc_output/
+
+# Claude Code local tooling (skills, local settings) — not part of the site
+.claude/
+
+# Editor & OS junk
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+tmp/
+*.tmp
